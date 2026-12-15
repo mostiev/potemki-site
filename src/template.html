@@ -1001,21 +1001,4 @@ window.__rose=TEX.rose;
 renderCart();
 {const r=parseHash();go(r.v,r.data,false);try{history.replaceState({v:r.v},"",hashFor(r.v,r.data))}catch(e){}}
 </script>
-
 </template>
-<script>
-(() => {
-  const opens = Date.parse('2026-12-17T00:00:00+03:00');
-  function showShop() {
-    const delay = opens - Date.now();
-    if (delay > 0) {
-      setTimeout(showShop, Math.min(delay, 2147483647));
-      return;
-    }
-    document.getElementById('maintenance').remove();
-    const shop = document.getElementById('shop');
-    shop.replaceWith(document.importNode(shop.content, true));
-  }
-  showShop();
-})();
-</script>
