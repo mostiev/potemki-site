@@ -456,8 +456,25 @@ details>div{padding-bottom:18px;color:var(--muted);font-size:16px}
   .tiles{grid-template-columns:1fr}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+#maintenance{
+  min-height:100vh;min-height:100svh;display:grid;align-content:center;
+  justify-items:center;text-align:center;padding:40px 20px;gap:12px;
+  font-size:clamp(17px,2vw,24px)
+}
+#maintenance svg{width:min(77vw,530px);margin-bottom:clamp(30px,7vh,70px)}
+#maintenance h1{font-size:clamp(30px,5vw,64px);line-height:1.1;letter-spacing:-.04em}
+#maintenance p{color:var(--muted)}
+#maintenance time{display:inline-block;color:var(--red);padding:6px 18px;
+  border-radius:99px;box-shadow:var(--sh-hot);margin:10px 4px}
 </style>
 
+<main id="maintenance">
+  <div role="img" aria-label="Потемки">{{LOGO_WORD}}</div>
+  <h1>Спасибо, что заглянули!</h1>
+  <p>Сайт на техническом обслуживании.</p>
+  <div>Возвращайтесь <time datetime="2026-12-17">17.12.2026</time></div>
+</main>
+<template id="shop">
 <div class="marquee" aria-label="Объявления"><div class="marquee__clip"><div class="marquee__track" id="mq"></div></div></div>
 
 <div class="pills">
@@ -983,4 +1000,22 @@ window.__rose=TEX.rose;
 
 renderCart();
 {const r=parseHash();go(r.v,r.data,false);try{history.replaceState({v:r.v},"",hashFor(r.v,r.data))}catch(e){}}
+</script>
+
+</template>
+<script>
+(() => {
+  const opens = Date.parse('2026-12-17T00:00:00+03:00');
+  function showShop() {
+    const delay = opens - Date.now();
+    if (delay > 0) {
+      setTimeout(showShop, Math.min(delay, 2147483647));
+      return;
+    }
+    document.getElementById('maintenance').remove();
+    const shop = document.getElementById('shop');
+    shop.replaceWith(document.importNode(shop.content, true));
+  }
+  showShop();
+})();
 </script>

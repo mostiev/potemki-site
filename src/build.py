@@ -23,7 +23,7 @@ head = ('<!doctype html>\n<html lang="ru">\n<head>\n<meta charset="utf-8">\n'
         '<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">\n'
         '<meta name="description" content="Потемки — маленький свечной заводик. Свечи ручной работы из оливкового, пчелиного и соевого воска.">\n'
         '<style>:root{padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bottom)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>\n')
-i = t.index('<div class="marquee"')
+i = t.index('<main id="maintenance"')
 open(os.path.join(ROOT, "index.html"), "w", encoding="utf-8").write(head + t[:i] + "</head>\n<body>\n" + t[i:] + "\n</body>\n</html>\n")
 # тело без обёртки — для превью-артефакта в Claude
 open(os.path.join(ROOT, "src", "artifact.html"), "w", encoding="utf-8").write(t)
