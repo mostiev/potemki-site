@@ -1,15 +1,18 @@
 <!doctype html>
 <html lang="ru">
 <head>
+<link rel="canonical" href="https://potemki.shop/">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="description" content="Потемки — маленький свечной заводик. Свечи ручной работы из оливкового, пчелиного и соевого воска.">
+<meta name="description" content="Потемки — маленький свечной завод. Столовые и фигурные свечи ручной работы, аромасвечи в банке «Роза» и «Хвоя».">
 <style>:root{padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bottom)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
-<title>Потемки</title>
+<title>Потемки</title><link rel="icon" href="images/emblem.png">
 <meta name="claude:viewport-fit-sides" content="cover">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@300;400;500&family=Spectral:ital,wght@0,300;0,400;1,300&display=swap">
+
+
+
 <style>
 :root{color-scheme:light}
 /* Layout: музейный белый лист как у MoMu — бегущая строка с «пламенной» тенью, большой логотип,
@@ -475,14 +478,1185 @@ details>div{padding-bottom:18px;color:var(--muted);font-size:16px}
   border-radius:99px;box-shadow:var(--sh-hot);margin:10px 4px}
 </style>
 
+<style>
+:root{
+  --pl:max(4vw,env(safe-area-inset-left));--pr:max(4vw,env(safe-area-inset-right));
+  --bg:#f8f7f4;--fg:#1b1c1e;--rule:#767878;--accent:#df504b;
+  --sans:"Helvetica Neue",Helvetica,Arial,sans-serif;--serif:var(--sans);--pill:var(--bg);--pill-fg:var(--fg);
+  --line:#a6a7a4;--muted:#515354;--soft:#cccdcb;--tile:#e6e7e5;
+  --red:#b43735;--orange:#ff7c66;--glow:none;--sh:none;--sh-hot:none;
+  --gap:clamp(14px,2vw,36px);--space:clamp(52px,7vw,120px)
+}
+body{font-size:16px;font-weight:400;line-height:1.4}
+button,input,select,textarea{color:inherit}
+.announcement{font-size:13px;margin-right:1.6vw}
+.mast{position:sticky;top:env(safe-area-inset-top);z-index:70;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:clamp(76px,6.4vw,100px);background:var(--bg);border-bottom:1px solid var(--rule)}
+.mast-brand{display:grid;justify-items:center}
+.mast nav{display:flex;align-items:center;gap:clamp(14px,2vw,38px);font-size:15px}
+.mast nav:last-child{justify-self:end;gap:6px;margin-right:-9px}
+.mast .bare:hover,.sectionhead button:hover,.quick:hover,.story button:hover{color:var(--red)}
+.mast .logo,.menu .logo{width:clamp(146px,17vw,264px)}
+.icon{grid-template-rows:1fr;border:none;background:none;display:grid;place-items:center;width:42px;height:44px;padding:0;position:relative}
+.icon svg{width:23px;fill:none;stroke:currentColor;stroke-width:1.3}
+#menuBtn{margin-left:-9px}
+#cartCount:not(:empty){position:absolute;top:0;right:-1px;border-radius:50%;background:var(--fg);color:white;font-size:11px;min-width:18px;line-height:18px}
+.sectionhead button{font-size:clamp(13px,1.1vw,18px);white-space:nowrap}
+.item{width:100%;text-align:left}
+.photo img{width:100%;height:100%;object-fit:cover;transition:transform .65s;display:block}
+@media(hover:hover){.item:hover img{transform:scale(1.04)}}
+.ph{background:var(--tile)}
+.ph svg{opacity:.52;width:33%}
+.vogne{padding-bottom:var(--space)}
+.strip3{padding-top:0}
+.acard__img,.article__img,.row__img{object-position:50% 70%}
+.acard__link:hover .acard__img{box-shadow:none}
+.lookup{padding:20px 0 var(--space)}
+.lookup input{width:100%;border:none;border-bottom:1px solid;padding:12px 0;margin-bottom:36px;font-size:clamp(22px,3vw,44px)}
+.lookup input:focus{outline:none;border-color:var(--red)}
+.pill,.chip,.qty,.select,.opt,.nl .input,.input,.form textarea,.fb textarea{box-shadow:none;border:1px solid var(--line);border-radius:0;font-size:15px}
+.pill--hot,.pill:hover,.chip:hover,.opt:has(input:checked){border-color:var(--fg)}
+.pill--hot{color:white;background:var(--fg)}
+.pill--hot:hover{background:var(--red)}
+.pill--dark{color:white}
+.toast{height:auto;white-space:normal;padding:14px 20px}
+.chip{padding:0 13px}
+.chips{gap:8px}
+.display,.pdp__title,.mus__lead{font:400 clamp(32px,3vw,54px)/1.1 var(--serif);letter-spacing:-.035em;overflow-wrap:anywhere}
+.crumbs{padding:16px 0 24px;font-size:13px}
+.label,.menu__grid h4,.form legend,.mus__lab{white-space:normal;text-transform:none;font-size:19px}
+.label:before,.menu__grid h4:before,.form legend:before,.mus__lab:before{display:none}
+.menu__grid button{font-size:clamp(19px,1.6vw,26px)}
+.menu__grid h4{color:var(--muted);font-size:15px}
+.menu__grid ul{gap:12px}
+body:has(.menu:not([hidden]),.drawer.on){overflow:hidden}
+.pdp{align-items:start;padding:0 0 var(--space);grid-template-columns:minmax(0,1fr)}
+.pdp__media{display:block;min-width:0;padding:0;border:none;margin:0}
+.pdp__media>*{width:100%;aspect-ratio:auto}
+.pdp__info{min-width:0;position:static;gap:16px}
+.pdp__price{font-size:22px}
+.unit{font-size:.9em;color:var(--muted);white-space:nowrap}
+.buy .pill{flex:1;padding:0 14px}
+@media(min-width:900px){
+  .pdp{grid-template-columns:1.15fr 1fr;gap:7vw}
+  .pdp__media{max-width:min(680px,67vh);width:100%;justify-self:center}
+  .pdp__info{max-width:560px}
+}
+.form fieldset,.form,.lbl,.two,.checkout>*{min-width:0}
+.form input,.form textarea{width:100%;min-width:0}
+.form input[type=radio]{width:auto}
+.tile{min-height:54px;text-align:left;justify-items:start;font-size:16px;padding:0;animation:none}
+.tiles{padding-block:28px;gap:16px}
+.foot.foot--min,.copy{font-size:14px}
+.foot.foot--min ul{flex-wrap:wrap}
+.nl .input{padding-left:14px}
+.nl__go{border-radius:0}
+.cells--3.bleed{margin-inline:0;gap:24px;border:0}
+.cells--3.cells .cell{border:0;border-top:1px solid var(--line);padding:18px 0}
+.cell__title{background:none}
+.cell__meta{font-size:16px}
+@media(max-width:960px){
+  .mast .bare{display:none}
+  .products,.products:has(>.product:nth-child(3):last-child){grid-template-columns:repeat(2,minmax(0,1fr));row-gap:26px}
+  .mast .logo{width:38vw;max-width:240px}
+  .mast nav:last-child{gap:0}
+  .icon svg{width:20px}
+}
+@media(max-width:700px){
+  .mast{height:78px}
+  .mast .logo{width:36vw}
+  .icon{width:36px}
+  .tiles{grid-template-columns:1fr;gap:0}
+  .tile{border-bottom:1px solid var(--line);min-height:48px}
+  .menu .logo{width:42vw}
+  .chips{padding-block:4px}
+  .drawer{padding-inline:14px}
+  .ln{gap:9px;grid-template-columns:56px minmax(0,1fr) auto}
+  .ln img,.ln .ph{width:56px;height:72px}
+  .ln__name{font-size:17px}
+  .fire__title{text-align:center}
+}
+.toast{width:max-content;max-width:90vw;text-align:center}
+.inquire{text-align:left;font-size:.95em;color:var(--muted);min-height:42px;margin-top:auto}
+.inquire:hover,.mail{text-decoration:underline;text-underline-offset:4px}
+.ask{display:block;text-align:center;background:var(--fg);color:white;padding:14px}
+.ask:hover{background:var(--red)}
+.essay-set{display:grid;grid-template-columns:minmax(90px,32%) 1fr;align-items:center;gap:18px;font-size:15px;text-align:left;width:100%;margin-top:10px;border-top:1px solid var(--rule);padding-top:16px}
+.essay-set img{width:min(100%,440px)}
+.frames{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.frames img{flex:none;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 66%;scroll-snap-align:start}
+.thumbs{display:flex;gap:12px;padding-top:12px}
+.thumbs img{display:block;width:58px;aspect-ratio:4/5;object-fit:cover;object-position:center 66%}
+.thumbs [aria-pressed=true]{outline:1px solid;outline-offset:2px}
+.letter{display:grid;gap:14px;align-content:start}
+.letter span{user-select:all;overflow-wrap:anywhere}
+.letter textarea{width:100%;min-height:17em;background:var(--tile);border:none;resize:vertical;font-size:16px;padding:18px}
+.subscribe{color:white;border-bottom:1px solid}
+.essay details[open] summary span:first-child,.essay details:not([open]) summary span:last-child{display:none}
+
+.lookup input{background:transparent}
+/* Нейтральное освещение без синей тонировки */
+img[data-photo]{filter:saturate(.76)}
+img[data-photo="egg-pair"]{filter:saturate(.25) brightness(1.11)}
+img[data-photo="pink-real"]{filter:grayscale(1) sepia(.055) brightness(1.16)}
+img[data-photo^="pillar-"]{filter:saturate(.48) brightness(1.035)}
+img[data-photo="jar"],img[data-photo="rose"]{filter:saturate(.57) brightness(1.04)}
+img[data-photo="flames"]{filter:none}
+/* Единый масштаб столбиков диаметром 5 см, с опорой на линию основания. */
+.studio-photo{display:block;width:100%;aspect-ratio:4/5;overflow:hidden;flex:none;scroll-snap-align:start}
+.photo .studio-photo{height:100%}
+.thumbs .studio-photo{width:58px}
+.studio-photo img[data-photo]{display:block;width:100%;height:100%;object-fit:cover;object-position:center 82%;scroll-snap-align:none;transform-origin:50% 82%}
+.studio-photo img[data-photo="pillar-75"]{scale:1.23 1.01}
+.studio-photo img[data-photo="pillar-10"]{scale:1.44 1.12}
+.studio-photo img[data-photo="pillar-12"]{scale:1.34 1.22}
+.studio-photo img[data-photo="pillar-15"]{scale:1.32 1.12}
+.studio-photo img[data-photo="pillar-set"]{scale:1.25 1}
+.studio-photo img[data-photo^="dinner"]{object-fit:fill}
+.studio-photo img[data-photo="dinner-tall"]{scale:1 1.016;transform-origin:50% 100%}
+.egg-focus{display:block;overflow:hidden;position:relative;width:100%;height:100%}
+.frames .egg-focus,.thumbs .egg-focus{height:auto;flex:none;aspect-ratio:4/5;scroll-snap-align:start}
+.thumbs .egg-focus{width:58px}
+.egg-focus img[data-photo]{position:absolute;width:242%;max-width:none;height:auto;aspect-ratio:auto;top:50%;left:50%;transform:translate(-65.7%,-69.5%);scroll-snap-align:none}
+.egg-focus.egg-small img[data-photo]{transform:translate(-26.8%,-77.8%)}
+.egg-plate img[data-photo],.article img[data-photo="egg-pair"],.row img[data-photo="egg-pair"],.gal img[data-photo="egg-pair"]{object-position:center 96%}
+.frames>img[data-photo="egg-pair"]{object-position:center bottom}
+.mark[data-kind="thin"]{background:#69846c}
+
+/* Разворот и указатель */
+.spread,.inventory{display:grid;grid-template-columns:17% 48% 35%;margin-top:clamp(22px,2.2vw,38px);--pad:clamp(14px,1.55vw,32px)}
+.spread>*,.inventory>*{min-width:0;padding-inline:var(--pad);border-left:1px solid var(--rule)}
+.spread>:first-child,.inventory>:first-child{padding-left:0;border:0}
+.spread>:last-child,.inventory>:last-child{padding-right:0}
+.register{display:flex;flex-direction:column;align-items:stretch;font-size:clamp(14px,1.05vw,18px)}
+.letterform{width:fit-content;margin:0 auto clamp(14px,1.5vw,26px);font:1000 14vw/.76 "Arial Black","Helvetica Neue",Arial,sans-serif;transform:scaleX(.76);color:var(--accent);-webkit-text-stroke:.038em}
+.register-name,.to-all{border-top:1px solid var(--rule);text-align:left;letter-spacing:-.03em}
+.register-name{padding:10px 0 8px;font-size:clamp(24px,2vw,38px)}
+.key{display:grid;align-content:start;gap:2px;text-align:left;padding-bottom:20px}
+.key button,.to-all,.related,.essay-link,.quick{min-height:36px}
+.register .to-all{border-top:1px solid var(--rule);font-weight:500;padding-top:8px}
+.mark{display:inline-block;width:.65em;height:.65em;margin-right:.68em;vertical-align:.06em;border-radius:50%;background:var(--accent)}
+.mark[data-kind="table"]{background:#537f95}
+.mark[data-kind="pillar"]{background:#a5a351}
+.mark[data-kind="shape"]{background:#977395}
+.key button:hover,.to-all:hover,.essay-link:hover,.related:hover,.item:hover .entry-name{color:var(--red)}
+.spread h1,.spread h2,.sectionhead h2{font-size:clamp(30px,2.9vw,55px);letter-spacing:-.038em;line-height:1.06}
+.entry-line,.entry-line>span:last-child{display:flex;align-items:center}
+.entry-line{font-size:clamp(13px,1vw,18px);justify-content:space-between;margin:8px 0 15px;line-height:1.18}
+.key [aria-current],.spread .entry-line>span:last-child,.number{color:var(--red);font-variant-numeric:tabular-nums}
+.spread h1,.spread h2{display:flex;align-items:baseline;min-height:clamp(32px,3.08vw,59px);margin-bottom:15px}
+.spread .story h2{display:block;font-size:clamp(22px,2.05vw,38px);font-weight:400;color:#62605c;letter-spacing:-.022em;line-height:1.15;padding-top:clamp(6px,.63vw,12px)}
+.spread img,.egg-plate{display:block;width:100%}
+@media(min-width:961px){.spread img{height:27.8vw}}
+.cover img,.egg-plate img{object-fit:cover}
+.cover img{aspect-ratio:1.47;object-position:center 40%}
+.egg-plate img{aspect-ratio:1.12;object-position:50% 58%}
+.excerpt,.story p{padding-top:13px}
+.essay details{border:0}
+.essay summary,.essay-link{font-size:15px;font-weight:600;padding:12px 0 0;gap:12px;width:fit-content;align-items:center}
+.essay details>div{padding:16px 0 0;color:inherit}
+.story .related{border-top:1px solid var(--rule);display:block;margin-top:12px;width:100%;padding-top:10px;text-align:left;font-size:14px}
+.sectionhead{display:flex;justify-content:space-between;align-items:center;margin:clamp(32px,3.4vw,70px) 0 20px;border-top:1px solid var(--rule);padding-top:.9em;gap:12px}
+.sectionhead h2{font-size:clamp(26px,2.4vw,40px)}
+.sectionhead button{color:var(--red)}
+/* Записи каталога */
+.inventory{grid-template-columns:17% minmax(0,1fr);margin-bottom:var(--space)}
+.inventory .page{padding-top:0}
+.inventory .crumbs{padding:0 0 12px}
+.products{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:38px var(--gap)}
+.listings .products,.products:has(>.product:nth-child(3):last-child){grid-template-columns:repeat(3,minmax(0,1fr))}
+.product{display:flex;flex-direction:column;min-width:0;position:relative;padding-top:12px;border-top:1px solid var(--rule)}
+.product:before,.acard:not(:first-child):before{content:"";position:absolute;left:calc(var(--gap) / -2);top:0;bottom:0;width:1px;background:var(--rule)}
+.products>.product:nth-child(4n+1):before{display:none}
+:is(.listings .products,.products:has(>.product:nth-child(3):last-child))>.product:before{display:block}
+:is(.listings .products,.products:has(>.product:nth-child(3):last-child))>.product:nth-child(3n+1):before{display:none}
+.entry-name{font-size:clamp(20px,1.75vw,32px);letter-spacing:-.035em;line-height:1.06;min-height:2.12em;display:block;text-wrap:balance}
+.photo{display:block;width:100%;overflow:hidden;background:var(--tile);aspect-ratio:1/1.18}
+.record,.facts{display:grid;grid-template-columns:42% 1fr;line-height:1.22;font-size:clamp(14px,1.02vw,18px);gap:5px 4px;margin:16px 0}
+.record dt,.facts dt{font-weight:600;color:var(--fg);padding-left:1.1em;position:relative}
+.record dt:before,.facts dt:before{content:"•";position:absolute;left:0;font-weight:400}
+.record dd,.facts dd{margin:0;min-width:0}
+.product .inquire,.price-line{display:flex;align-items:center;justify-content:space-between;margin-top:auto;border-top:1px solid var(--line);min-height:43px;font-size:15px}
+.quick,.product .inquire{font-weight:500;color:var(--fg);font-size:14px}
+.product .inquire:hover,.quick:hover{color:var(--red)}
+.pdp__info .entry-line{margin:0;padding-bottom:12px;border-bottom:1px solid var(--rule)}
+.pdp__info .record,.facts{font-size:16px;grid-template-columns:36% 1fr;gap:9px 6px}
+.pdp__info .inquire{margin:0}
+@media(min-width:900px){
+  .pdp{grid-template-columns:1fr 1fr;gap:0}
+  .pdp__media{padding-right:2vw;max-width:min(100%,66vh)}
+  .pdp__info{max-width:none;border-left:1px solid var(--rule);padding:0 2vw}
+}
+/* Журнал и нижнее поле */
+.strip3{gap:var(--gap);grid-auto-columns:calc((100% - 2 * var(--gap))/3)}
+.acard{position:relative;border-top:1px solid var(--rule);padding-top:14px}
+.acard__title{order:-1;letter-spacing:-.025em;font-weight:400}
+.article{padding:20px 0;text-align:left;align-items:start;justify-items:start;gap:14px}
+
+.article__img{width:100%;aspect-ratio:1.1}
+@media(min-width:900px){
+  .article{grid-template-columns:42% 1fr;column-gap:3vw}
+  .article>*{grid-column:2}
+  .article .article__img{grid-column:1;grid-row:1/span 6;aspect-ratio:4/5}
+  .article .prose{border-top:1px solid var(--rule);padding-top:16px}
+}
+.fire{background:none;min-height:0;border-block:1px solid var(--rule);padding-block:24px;color:var(--fg);margin-inline:0}
+.fire__in{display:grid;align-items:center;padding:0;grid-template-columns:auto 1fr 1fr auto;gap:2vw;text-align:left;justify-items:start}
+
+.fire__title,.fire__sub,.subscribe{color:inherit;margin:0;letter-spacing:normal;text-transform:none;text-align:left}
+.fire__title{padding-left:0;font-size:clamp(23px,2vw,34px);letter-spacing:-.035em}
+.fire__sub{font-size:15px}
+.subscribe{color:var(--red)}
+.tiles{padding-block:15px;grid-template-columns:repeat(4,1fr);gap:0}
+.tile{min-height:36px;padding:6px;font-size:15px}
+.tile+.tile{border-left:1px solid var(--line)}
+@media(max-width:1080px){
+ .mast .announcement{display:none}
+ .spread{grid-template-columns:18% 46% 36%}
+}
+@media(max-width:960px){
+ .products,.products:has(>.product:nth-child(3):last-child),.listings .products{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .products>.product:nth-child(odd):before{display:none!important}
+ .products>.product:nth-child(even):before{display:block!important}
+ .spread{grid-template-columns:54% 46%}
+ .spread .register,.inventory .register{grid-column:1/-1;display:flex;flex-direction:row;align-items:center;gap:16px;border-bottom:1px solid var(--rule);padding:0 0 15px;margin:0 0 20px}
+ .spread .essay,.inventory .listings{padding-left:0;border:0}
+ .inventory{display:block}
+ .letterform{font-size:88px;line-height:.8;margin:0}
+ .register-name{display:none}
+ .key{display:flex;gap:14px;padding:0;flex-wrap:wrap}
+ .register .to-all{margin-left:auto;border:0;padding:0;white-space:nowrap}
+ .fire__in{grid-template-columns:auto 1fr auto}
+ .fire__sub{grid-row:2;grid-column:2}
+
+ .strip3{grid-auto-columns:46%}
+}
+@media(max-width:700px){
+ .spread,.inventory{display:block;margin-top:14px}
+ .spread .register,.inventory .register{gap:10px;padding-bottom:14px}
+ .letterform{font-size:78px}
+ .key{display:grid;grid-template-columns:1fr 1fr;column-gap:12px;flex:1}
+ .spread .register,.inventory .register{display:grid;grid-template-columns:auto 1fr}
+ .register .letterform{grid-row:1/3}
+ .register .to-all{grid-column:2;margin:0}
+ .key button{min-height:31px;font-size:14px}
+ .register .to-all{display:block;font-size:13px;min-height:34px;text-align:left}
+ .spread .essay{padding-right:0}
+ .spread .story{padding:16px 0 0;border-left:0;border-top:1px solid var(--rule);margin-top:24px}
+ .spread .story h2{padding:0;min-height:0}
+ .spread h1,.spread h2{margin-bottom:12px}
+ .cover img{aspect-ratio:1.3}
+ .egg-plate img{aspect-ratio:1.1}
+ .sectionhead h2{font-size:23px;letter-spacing:-.04em}
+ .sectionhead button{white-space:normal;text-align:right}
+ .entry-name{font-size:clamp(17px,4.8vw,23px)}
+ .product .entry-line{font-size:12px;margin:5px 0 10px}
+ .products{column-gap:16px;--gap:16px;row-gap:23px}
+ .product .record{grid-template-columns:auto 1fr;gap:6px 8px;font-size:13px}
+ .product dt{padding:0}
+ .product dt:before{display:none}
+ .product .inquire,.price-line,.quick{font-size:13px}
+ .price-line{flex-wrap:wrap}
+ .tiles{grid-template-columns:1fr 1fr}
+ .tile{border:0;text-align:left;justify-items:start;padding:8px}
+ .tile:nth-child(odd){border-left:none}
+ .fire__in{grid-template-columns:auto 1fr;gap:8px 22px}
+ .subscribe{grid-column:2}
+
+ .strip3{grid-auto-columns:78%}
+}
+@media(max-width:380px){
+ .entry-name{min-height:3.18em}
+ .key button{font-size:12px}
+ .letterform{font-size:68px}
+ .product .record{grid-template-columns:1fr 1fr;gap:5px;font-size:12px}
+ .product .entry-line{font-size:11px}
+ .product .record dd{overflow-wrap:anywhere}
+ .product .quick{font-size:0}
+ .quick:after{content:"＋";font-size:19px}
+}
+
+@media(min-width:1220px){
+ .listings .entry-name{min-height:1.06em}
+}
+@media(min-width:961px){
+ .inventory .register{align-self:start;position:sticky;top:calc(clamp(76px,6.4vw,100px) + 24px)}
+}
+@media(max-height:680px){.inventory .register{position:static}}
+
+@media(min-width:1220px){.listings:has([data-id="pillar-set"]) .entry-name{min-height:2.12em}}
+
+@media(min-width:800px){.menu__grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.selection{margin-bottom:var(--space)}
+.selection .product{border:0;padding:0}
+.selection .entry-name{margin-bottom:14px;min-height:0}
+.listings h1{margin-bottom:24px}
+.back-catalog{margin:24px 0 var(--space)}
+.author-note,.collaboration{display:grid;grid-template-columns:1fr 2fr;gap:var(--gap);padding:22px 0;border-top:1px solid var(--rule);text-align:left;width:100%}
+.collaboration{margin-top:42px;font-size:18px}
+.collaboration:hover{color:var(--red)}
+.author-note h2{font-size:clamp(18px,1.5vw,24px);font-weight:400;line-height:1.35}
+.author-note p{margin-bottom:1em}
+.quotation,.quotation blockquote{margin:0}
+.quotation{border-block:1px solid var(--rule);padding:20px 0}
+.quotation figcaption{font-size:15px;margin-top:14px}
+.pdp__info .chips{flex-wrap:wrap}
+@media(max-width:700px){
+ .author-note,.collaboration{grid-template-columns:1fr;gap:12px}
+ .selection .products:has(>.product:nth-child(3):last-child){grid-template-columns:1fr}
+ .selection .product:before{display:none!important}
+ .selection .item{display:flex;align-items:center;justify-content:space-between;border-top:1px solid var(--line);padding-top:12px}
+ .selection .photo{order:-1;width:30%;aspect-ratio:4/5}
+ .selection .entry-name{font-size:21px;margin:0}
+ .selection .products{row-gap:12px}
+ .ln .price{font-size:13px}
+}
+.quick{min-width:38px}
+@media(max-width:899px){
+ .pdp{gap:16px;padding-bottom:18px}
+ .pdp__media{width:min(100%,32svh);justify-self:center}
+ .pdp__info{width:100%;gap:12px}
+ .pdp__info .entry-line{display:none}
+ .pdp__info .chips{margin:0;padding:0;gap:6px;overflow:visible}
+ .pdp__info .chip{font-size:14px;padding:0 10px}
+ .pdp__info .wax:not(.sizes){display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap}
+ .pdp__price{font-size:18px}
+ .pdp__title{font-size:clamp(24px,6.8vw,30px)}
+ .pdp__media .thumbs{gap:8px;padding-top:8px}
+ .pdp__media .thumbs img,.pdp__media .thumbs span{width:36px}
+ .pdp__media .thumbs span img{width:100%}
+ .pdp__media .thumbs .egg-focus img{width:242%}
+ .crumbs.page:has(+ .pdp){padding:10px 0 14px}
+ .price-line .quick{font-size:0}
+ .price-line .quick:after{content:"＋";font-size:20px}
+}
+
+/* Потемки × Рихтер. Снимки сохраняют пропорции оригиналов. */
+.richter-photo,.spread .richter-photo{display:block;width:100%;height:auto}
+.richter-link,.plate{display:block;width:100%;text-align:left}
+.opening{grid-template-columns:17% 46% 37%}
+.opening .opening-side{display:flex;flex-direction:column;justify-content:space-between;gap:18px}
+.opening .opening-side h2{font-size:clamp(21px,2.15vw,42px);font-weight:400;line-height:1.1;min-height:0;margin-bottom:12px;letter-spacing:-.03em}
+.opening-side p{max-width:30ch}
+.opening-side .tl,.richter-text .tl{display:inline-block;color:var(--red);margin-top:14px}
+.opening-side .richter-link{width:87%}
+.readings.spread{grid-template-columns:58% 42%;border-top:1px solid var(--rule);padding-top:24px;margin-bottom:var(--space)}
+.richter{padding-bottom:var(--space)}
+.richter .display{margin-bottom:24px}
+.richter-pair,.richter-sequence{display:grid;grid-template-columns:1fr 1fr;gap:var(--gap);margin-bottom:var(--gap);align-items:start}
+.richter-sequence{grid-template-columns:repeat(3,minmax(0,1fr))}
+.plate{cursor:zoom-in}
+/* Общий ритм длинных текстов по образцу описания коллаборации. */
+.richter-text,.article .prose,.readings p,.mus__body,.doc>p:not(.small),.author-note p,.specifications p{
+ font:400 clamp(17px,1.4vw,23px)/1.36 var(--sans);
+ text-align:left;letter-spacing:normal
+}
+.richter-text p,.article .prose,.readings p,.mus__body,.doc>p,.author-note p,.specifications p{max-width:48ch}
+.richter-text p,.article .prose p+p,.readings p+p{margin-top:1em}
+.mus__body,.author-sign{margin-inline:auto}
+.author-sign{max-width:48ch;font-size:clamp(17px,1.4vw,23px)}
+.doc{row-gap:clamp(17px,1.4vw,23px)}
+.richter-text{padding-top:15px;border-top:1px solid var(--rule)}
+.richter-text h2{font:400 clamp(26px,2.4vw,44px)/1.08 var(--sans);letter-spacing:-.035em}
+.richter .quotation{font-size:clamp(22px,2.3vw,42px);line-height:1.2;letter-spacing:-.02em;padding:clamp(25px,4vw,64px) 6vw;margin:var(--gap) 0}
+.richter .quotation figcaption{letter-spacing:normal}
+.richter .insert{margin-block:var(--space)}
+#viewer{background:var(--bg);color:var(--fg);border:0;padding:0;width:100%;max-width:100%;height:100%;max-height:100%;overscroll-behavior:contain}
+#viewer .close-photo{position:sticky;top:0;left:0;width:100%;display:flex;justify-content:flex-end;background:var(--bg);padding:12px var(--pr)}
+#viewer img{width:auto;height:calc(100svh - 60px);max-width:100%;object-fit:contain;margin:auto;cursor:zoom-in}
+#viewer img.zoomed{height:auto;width:max(100%,1024px);max-width:none;cursor:zoom-out}
+body:has(#viewer[open]){overflow:hidden}
+@media(max-width:960px){
+ .opening.spread{grid-template-columns:54% 46%}
+ .opening .opening-main{border:0;padding-left:0}
+ .opening-side .richter-link{width:75%}
+}
+@media(max-width:700px){
+ .opening.spread{display:flex;flex-direction:column}
+ .opening .opening-main{padding:0}
+ .opening .opening-side{border:0;padding:0;margin-top:12px}
+ .opening .opening-side h2{font-size:21px;margin-bottom:6px}
+ .opening-side .richter-link{display:none}
+ .opening-side p{max-width:none;font-size:15px}
+ .opening-side .tl{margin-top:8px}
+ .opening.spread .register{order:3;margin:22px 0 0;padding:15px 0 0;border-top:1px solid var(--rule);border-bottom:none}
+ .opening .opening-main .richter-link{max-width:42svh;margin:auto}
+ .richter-pair{grid-template-columns:1fr;gap:18px;margin-bottom:28px}
+ .richter-sequence{gap:6px}
+ .richter .packaging{grid-template-columns:1fr 1fr;gap:12px}
+ .richter .quotation{padding-inline:0}
+ .richter .display{margin-bottom:16px}
+ .richter .author-note{margin-top:24px}
+}
+
+/* Витрина, заказ и подписи */
+.studio-notice{font-size:14px;line-height:1.45;padding:12px 0;border-bottom:1px solid var(--rule);color:var(--muted)}
+.studio-notice button{color:var(--fg);text-decoration:underline;text-underline-offset:3px}
+.sketch{width:64px;height:auto;display:block}
+.author-sign{margin-bottom:32px}
+.partner-actions,.richter-credit{display:flex;gap:12px;flex-wrap:wrap}
+.richter-credit{justify-content:space-between;align-items:baseline;border-top:1px solid var(--rule);padding:18px 0;color:var(--muted)}
+.richter-credit address,.richter-credit small{font:inherit;font-size:15px}
+.doc h2{margin-top:12px}
+.availability{display:flex;align-items:center;margin-top:auto;border-top:1px solid var(--line);min-height:43px;font-size:14px;color:var(--muted);padding-block:6px}
+.stock-note{padding:12px 0;border-block:1px solid var(--rule);font-size:16px}
+.chip[disabled]{color:var(--muted);border-color:var(--line);cursor:not-allowed;opacity:1}
+.chip[disabled] small{margin-left:5px;font-size:.8em}
+.specifications .record dd{color:var(--fg)}
+.specifications .record{line-height:1.36}
+.specifications .record small{white-space:nowrap}
+.ln .studio-photo,.ln .egg-focus{width:72px;height:88px;display:block;overflow:hidden}
+.ln .studio-photo img{width:100%;height:100%;object-fit:cover}
+.ln .egg-focus img{max-width:none;width:242%;height:auto}
+.ln .price{white-space:nowrap}
+.sum>div{gap:8px}
+.sum>div>span:last-child{white-space:nowrap}
+@media(max-width:1100px){
+ .mast .announcement{display:none}
+}
+@media(max-width:799px){
+ .sketch{width:58px;grid-row:1/3}
+ .menu__grid{gap:24px}
+ .menu__grid ul{gap:0}
+ .menu__grid button{min-height:42px}
+ .menu__grid h4{margin-bottom:6px}
+ .doc,.checkout,.letter,.summary,.pdp__info>*{min-width:0}
+ .doc,.crumbs,.ln__name,.letter,.summary,.record dd{overflow-wrap:anywhere}
+ .record,.pdp__info .record{grid-template-columns:minmax(0,40%) minmax(0,1fr)}
+ .pdp__info .chip,.qty,.qty button,.price-line .quick,.drawer .pill{min-height:44px}
+ .qty button,.price-line .quick{min-width:44px}
+ .buy .qty{margin-top:0}
+ .buy .pill{min-height:46px}
+ .wax-choice .chip{font-size:14px;padding:0 10px}
+ .pdp .chips{display:flex;flex-wrap:wrap;overflow:visible;margin:0;padding:0;gap:6px}
+ .specifications summary{min-height:48px}
+ .pdp__info .record{font-size:15px}
+ .ln .studio-photo,.ln .egg-focus{width:56px;height:72px}
+ .doc .pill{min-height:44px}
+ .drawer__list{min-height:0}
+ .studio-notice{font-size:13px;padding:10px 0}
+ .pdp__media .thumbs button{min-width:44px;display:grid;justify-items:center}
+ .pdp__media .thumbs .egg-focus img{width:242%}
+}
+@media(max-width:600px){
+ .sketch{grid-row:1/4}
+ .fire__in{gap:6px 14px}
+ .subscribe{min-height:38px;display:flex;align-items:center}
+ .fire__sub{margin:0}
+ .availability,.product .pack-link{font-size:13px;line-height:1.26;min-height:46px}
+ .pdp .wax.variants,.pdp .wax.wax-choice{display:grid;justify-content:start;gap:6px}
+ .pdp__info .chip{padding-inline:9px}
+ .pdp .buy{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:10px}
+ .pdp__media{width:min(100%,32svh)}
+ .pdp__info{gap:14px}
+ .pdp__info .wax__label{font-size:14px}
+ .pdp__info .sizes .chip{flex:1 0 auto}
+ .pdp__info .qty span{min-width:20px}
+ .pdp__info .pill--hot{padding-inline:8px}
+ .richter-credit{gap:9px}
+ .partner-actions{display:grid;grid-template-columns:1fr}
+ .ln .qty button{min-width:38px}
+}
+@media(max-width:370px){
+ .pdp__info .chip{padding-inline:7px}
+ .pdp__info .sizes .chip{font-size:13px;padding-inline:6px}
+ .product .pack-link,.availability{font-size:12px}
+ .ln .ln__name{font-size:16px}
+ .ln .price{font-size:13px}
+ .sum{font-size:14px}
+ .pdp__info .record dt{padding-left:0}
+ .pdp__info .record dt:before{display:none}
+}
+
+/* Векторные указатели только для компьютера. */
+@media (min-width:961px) and (hover:hover) and (pointer:fine){
+ .link-out::after,.link-back::before{
+  content:"";display:inline-block;flex:none;width:.8em;height:.8em;margin-left:.25em;
+  background:currentColor;
+  --arrow:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M2 14 14 2M3 2h11v11' fill='none' stroke='black' stroke-width='1.4'/%3E%3C/svg%3E");
+  -webkit-mask:var(--arrow) center/contain no-repeat;mask:var(--arrow) center/contain no-repeat
+ }
+ .link-back::before{transform:rotate(-135deg);margin:0 .3em 0 0;vertical-align:-.05em}
+}
+
+.order-form{gap:26px}
+.order-form fieldset{border-top:1px solid var(--rule);padding-top:14px}
+.order-form legend{float:left;width:100%;padding:0;font-weight:500}
+.order-form .input{background:transparent;height:46px;flex:none;padding:0 12px;font-size:16px}
+.order-form .input:focus{outline:1px solid currentColor;outline-offset:1px}
+.order-form .lbl{font-size:14px}
+.order-confirm,.payment-result{display:grid;gap:14px}
+.order-confirm label{display:flex;align-items:start;gap:10px;font-size:14px}
+.order-confirm input[type=checkbox]{flex:none;width:18px;height:18px;margin:1px 0;accent-color:var(--fg)}
+.order-confirm .btn-wide{margin-top:0;font-size:17px}
+.order-confirm .btn-wide:disabled{background:#62615f;cursor:default}
+.order-confirm .btn-wide+.note{text-align:center}
+.order-notice{border-left:2px solid var(--red);padding-left:12px;font-size:15px}
+.mail-order{margin-top:20px}
+.mail-order summary{font-size:15px}
+.payment-result{max-width:540px;margin:6vh auto var(--space);line-height:1.36}
+.payment-result h1{font-size:clamp(26px,3vw,44px);letter-spacing:-.03em;line-height:1.12}
+.payment-result .pill{width:fit-content;min-height:46px}
+.checkout{align-items:start}
+@media(max-width:899px){
+ .checkout{gap:24px}
+ .checkout .summary{order:-1}
+ .checkout .summary .ln{padding-block:8px}
+ .checkout .summary .ln img,.checkout .summary .ln .studio-photo,.checkout .summary .ln .egg-focus{width:46px;height:54px}
+ .checkout .summary .ln{grid-template-columns:46px minmax(0,1fr) auto}
+ .checkout .summary .ln__name{font-size:16px}
+}
+</style>
 </head>
 <body>
-<main id="maintenance">
-  <div role="img" aria-label="Потемки"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="247.48 95.13 346.60 45.01"><path fill="currentColor" d="M 435.82 139.13 L 416.58 139.13 L 416.58 132.72 L 435.82 132.72 Z M 435.82 139.13  M 435.82 121.13 L 416.58 121.13 L 416.58 114.72 L 435.82 114.72 Z M 435.82 121.13  M 416.58 103.09 L 435.82 103.09 L 435.82 96.68 L 408.37 96.68 L 408.37 108.78 L 416.58 108.78 Z M 416.58 103.09  M 516.40 96.68 L 508.32 96.68 L 508.32 108.78 L 516.40 108.78 Z M 516.40 96.68  M 562.41 96.68 L 554.39 96.68 L 554.39 108.78 L 562.41 108.78 Z M 562.41 96.68  M 536.67 128.44 C 535.17 125.61 533.75 123.36 532.39 121.62 C 532.10 121.27 531.82 120.90 531.55 120.59 C 530.06 118.91 528.40 117.66 526.58 116.83 C 526.67 116.65 526.75 116.47 526.83 116.30 C 528.99 115.23 530.78 113.10 532.20 109.92 C 532.28 109.74 532.37 109.57 532.45 109.38 C 533.30 107.40 534.01 106.04 534.59 105.31 C 535.17 104.58 535.85 104.07 536.63 103.78 C 537.41 103.48 538.63 103.33 540.29 103.33 L 540.29 96.80 C 539.72 96.72 539.05 96.68 538.25 96.68 C 536.12 96.68 534.37 96.94 532.98 97.47 C 531.59 98 530.40 98.83 529.39 99.99 C 528.39 101.14 527.31 103.03 526.16 105.64 C 525.33 107.58 524.5 109.14 523.67 110.29 C 522.83 111.45 521.94 112.29 520.99 112.82 C 520.04 113.34 518.65 113.63 516.83 113.66 L 516.40 113.66 L 516.40 125.77 L 516.83 125.77 C 518.65 125.73 520.04 125.44 520.99 124.92 C 521.89 124.42 522.74 123.63 523.53 122.57 C 523.88 122.90 524.23 123.26 524.56 123.66 C 525.48 124.76 526.46 126.23 527.48 128.04 C 527.69 128.41 527.89 128.77 528.10 129.16 L 528.57 130.06 L 533.33 139.14 L 542.42 139.14 Z M 536.67 128.44  M 309.57 118.02 C 309.57 115.17 310.19 112.62 311.44 110.37 C 312.68 108.12 314.45 106.37 316.76 105.12 C 319.07 103.87 321.67 103.24 324.57 103.24 C 327.46 103.24 330.05 103.86 332.36 105.11 C 334.67 106.35 336.47 108.10 337.74 110.37 C 339.01 112.64 339.65 115.19 339.65 118.02 C 339.65 118.53 339.62 119.03 339.58 119.53 L 348.08 119.53 C 348.12 119.03 348.14 118.53 348.14 118.02 C 348.14 113.93 347.08 110.17 344.99 106.74 C 342.89 103.31 340.08 100.69 336.55 98.86 C 333.01 97.04 329.04 96.13 324.62 96.13 C 320.03 96.13 315.96 97.08 312.41 98.98 C 308.87 100.89 306.09 103.56 304.08 107.00 C 302.06 110.44 301.06 114.11 301.06 118.02 C 301.06 118.53 301.07 119.03 301.10 119.53 L 309.64 119.53 C 309.60 119.03 309.57 118.53 309.57 118.02  M 588.73 96.68 L 562.41 126.37 L 562.41 138.47 L 584.99 113 L 585.31 112.64 L 585.31 130.02 L 593.07 130.02 L 593.07 96.68 Z M 588.73 96.68  M 485.41 96.68 L 471.46 113.42 L 457.51 96.68 L 450.12 96.68 L 450.12 119.90 L 458.16 119.90 L 458.16 109.57 L 458.33 109.76 L 471.46 125.53 L 484.53 109.84 L 484.69 109.64 L 484.69 119.90 L 492.73 119.90 L 492.73 96.68 Z M 485.41 96.68  M 395.92 96.68 L 357.56 96.68 L 357.56 103.09 L 372.64 103.09 L 372.64 128.04 L 380.86 128.04 L 380.86 103.09 L 395.92 103.09 Z M 395.92 96.68  M 248.47 96.68 L 248.47 130.06 L 256.69 130.06 L 256.69 103.33 L 279 103.33 L 279 130.02 L 287.31 130.02 L 287.31 96.68 Z M 248.47 96.68 "/></svg></div>
-  <h1>Спасибо, что заглянули!</h1>
-  <p>Сайт на техническом обслуживании.</p>
-  <div>Возвращайтесь <time datetime="2026-12-20">20.12.2026</time></div>
-</main>
+
+<header class="mast wrap">
+  <nav>
+    <button class="icon" id="menuBtn" aria-label="Меню"><svg viewBox="0 0 24 24"><path d="M2 4h20M2 12h20M2 20h20"/></svg></button>
+    <button class="bare" data-go="catalog">Каталог</button>
+    <button class="bare" data-go="journal">В огне</button>
+    <button class="bare" data-go="about">О заводе</button>
+  </nav>
+  <div class="mast-brand"><button class="logo" data-go="home" aria-label="Потемки — на главную"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="247.48 95.13 346.60 45.01"><path fill="currentColor" d="M 435.82 139.13 L 416.58 139.13 L 416.58 132.72 L 435.82 132.72 Z M 435.82 139.13  M 435.82 121.13 L 416.58 121.13 L 416.58 114.72 L 435.82 114.72 Z M 435.82 121.13  M 416.58 103.09 L 435.82 103.09 L 435.82 96.68 L 408.37 96.68 L 408.37 108.78 L 416.58 108.78 Z M 416.58 103.09  M 516.40 96.68 L 508.32 96.68 L 508.32 108.78 L 516.40 108.78 Z M 516.40 96.68  M 562.41 96.68 L 554.39 96.68 L 554.39 108.78 L 562.41 108.78 Z M 562.41 96.68  M 536.67 128.44 C 535.17 125.61 533.75 123.36 532.39 121.62 C 532.10 121.27 531.82 120.90 531.55 120.59 C 530.06 118.91 528.40 117.66 526.58 116.83 C 526.67 116.65 526.75 116.47 526.83 116.30 C 528.99 115.23 530.78 113.10 532.20 109.92 C 532.28 109.74 532.37 109.57 532.45 109.38 C 533.30 107.40 534.01 106.04 534.59 105.31 C 535.17 104.58 535.85 104.07 536.63 103.78 C 537.41 103.48 538.63 103.33 540.29 103.33 L 540.29 96.80 C 539.72 96.72 539.05 96.68 538.25 96.68 C 536.12 96.68 534.37 96.94 532.98 97.47 C 531.59 98 530.40 98.83 529.39 99.99 C 528.39 101.14 527.31 103.03 526.16 105.64 C 525.33 107.58 524.5 109.14 523.67 110.29 C 522.83 111.45 521.94 112.29 520.99 112.82 C 520.04 113.34 518.65 113.63 516.83 113.66 L 516.40 113.66 L 516.40 125.77 L 516.83 125.77 C 518.65 125.73 520.04 125.44 520.99 124.92 C 521.89 124.42 522.74 123.63 523.53 122.57 C 523.88 122.90 524.23 123.26 524.56 123.66 C 525.48 124.76 526.46 126.23 527.48 128.04 C 527.69 128.41 527.89 128.77 528.10 129.16 L 528.57 130.06 L 533.33 139.14 L 542.42 139.14 Z M 536.67 128.44  M 309.57 118.02 C 309.57 115.17 310.19 112.62 311.44 110.37 C 312.68 108.12 314.45 106.37 316.76 105.12 C 319.07 103.87 321.67 103.24 324.57 103.24 C 327.46 103.24 330.05 103.86 332.36 105.11 C 334.67 106.35 336.47 108.10 337.74 110.37 C 339.01 112.64 339.65 115.19 339.65 118.02 C 339.65 118.53 339.62 119.03 339.58 119.53 L 348.08 119.53 C 348.12 119.03 348.14 118.53 348.14 118.02 C 348.14 113.93 347.08 110.17 344.99 106.74 C 342.89 103.31 340.08 100.69 336.55 98.86 C 333.01 97.04 329.04 96.13 324.62 96.13 C 320.03 96.13 315.96 97.08 312.41 98.98 C 308.87 100.89 306.09 103.56 304.08 107.00 C 302.06 110.44 301.06 114.11 301.06 118.02 C 301.06 118.53 301.07 119.03 301.10 119.53 L 309.64 119.53 C 309.60 119.03 309.57 118.53 309.57 118.02  M 588.73 96.68 L 562.41 126.37 L 562.41 138.47 L 584.99 113 L 585.31 112.64 L 585.31 130.02 L 593.07 130.02 L 593.07 96.68 Z M 588.73 96.68  M 485.41 96.68 L 471.46 113.42 L 457.51 96.68 L 450.12 96.68 L 450.12 119.90 L 458.16 119.90 L 458.16 109.57 L 458.33 109.76 L 471.46 125.53 L 484.53 109.84 L 484.69 109.64 L 484.69 119.90 L 492.73 119.90 L 492.73 96.68 Z M 485.41 96.68  M 395.92 96.68 L 357.56 96.68 L 357.56 103.09 L 372.64 103.09 L 372.64 128.04 L 380.86 128.04 L 380.86 103.09 L 395.92 103.09 Z M 395.92 96.68  M 248.47 96.68 L 248.47 130.06 L 256.69 130.06 L 256.69 103.33 L 279 103.33 L 279 130.02 L 287.31 130.02 L 287.31 96.68 Z M 248.47 96.68 "/></svg></button></div>
+  <nav>
+    <button class="bare tl announcement" data-go="delivery">Доставка в пределах МКАД</button>
+    <button class="icon" data-go="search" aria-label="Поиск"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="8"/><path d="m16 16 6 6"/></svg></button>
+    <button class="icon" id="cartBtn" aria-label="Корзина"><svg viewBox="0 0 24 24"><path d="M3.5 3h17l1.5 15q0 4-5 4H7q-5 0-5-4ZM7 3v2a5 5 0 0 0 10 0V3"/></svg><span id="cartCount"></span></button>
+  </nav>
+</header>
+<main id="app" class="wrap"></main>
+<dialog id="viewer" aria-label="Просмотр фотографии">
+  <button type="button" class="bare close-photo" aria-label="Закрыть просмотр">Закрыть ×</button>
+  <div></div>
+</dialog>
+
+<div class="wrap">
+  <section class="fire bleed" aria-label="Письма из Потемок">
+
+    <div class="fire__in">
+      <img class="sketch" alt="" id="sketch" width="64" height="96">
+      <p class="fire__title">Письма из Потемок</p>
+      <p class="fire__sub">О свечах раз в месяц.</p>
+      <a class="subscribe link-out" href="mailto:researchzarina@gmail.com?subject=Подписка&amp;body=Хочу%20получать%20письма%20из%20Потемок.">Подписаться на рассылку</a>
+    </div>
+  </section>
+  <nav class="tiles" aria-label="Быстрые ссылки">
+    <button class="tile" data-go="about">О заводе</button>
+    <button class="tile tile--blink" data-go="special">Спецзаказы и оптовые закупки</button>
+    <button class="tile" data-go="delivery">Доставка и оплата</button>
+    <button class="tile" data-go="care">Уход за свечой</button>
+  </nav>
+  <footer class="foot foot--min bleed wrap">
+    <div class="foot__logo"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="75.21 274.02 215.93 48.82"><path fill="currentColor" d="M 192.51 301.71 L 180.57 301.71 L 180.57 297.73 L 192.51 297.73 Z M 192.51 301.71  M 192.51 290.53 L 180.57 290.53 L 180.57 286.55 L 192.51 286.55 Z M 192.51 290.53  M 180.57 279.33 L 192.51 279.33 L 192.51 275.35 L 175.48 275.35 L 175.48 282.86 L 180.57 282.86 Z M 180.57 279.33  M 242.54 275.35 L 237.52 275.35 L 237.52 282.86 L 242.54 282.86 Z M 242.54 275.35  M 271.10 275.35 L 266.12 275.35 L 266.12 282.86 L 271.10 282.86 Z M 271.10 275.35  M 255.13 295.07 C 254.19 293.31 253.31 291.92 252.46 290.84 C 252.29 290.62 252.12 290.39 251.95 290.20 C 251.02 289.15 249.99 288.38 248.86 287.86 C 248.92 287.75 248.97 287.64 249.01 287.53 C 250.36 286.87 251.47 285.55 252.35 283.57 C 252.40 283.46 252.46 283.35 252.50 283.23 C 253.03 282.00 253.48 281.16 253.83 280.71 C 254.19 280.26 254.61 279.94 255.10 279.76 C 255.58 279.57 256.34 279.48 257.37 279.48 L 257.37 275.42 C 257.02 275.37 256.60 275.35 256.11 275.35 C 254.79 275.35 253.69 275.51 252.83 275.84 C 251.97 276.17 251.23 276.69 250.61 277.41 C 249.98 278.12 249.32 279.29 248.60 280.91 C 248.08 282.12 247.57 283.08 247.05 283.80 C 246.53 284.52 245.98 285.04 245.39 285.37 C 244.80 285.69 243.94 285.87 242.81 285.90 L 242.54 285.90 L 242.54 293.41 L 242.81 293.41 C 243.94 293.38 244.80 293.21 245.39 292.88 C 245.95 292.57 246.48 292.08 246.97 291.42 C 247.18 291.63 247.40 291.85 247.61 292.10 C 248.18 292.78 248.78 293.70 249.42 294.82 C 249.55 295.05 249.67 295.27 249.80 295.52 L 250.10 296.07 L 253.05 301.71 L 258.69 301.71 Z M 255.13 295.07  M 114.14 288.60 C 114.14 286.83 114.53 285.25 115.30 283.85 C 116.07 282.46 117.17 281.37 118.60 280.59 C 120.04 279.82 121.66 279.42 123.44 279.42 C 125.24 279.42 126.85 279.81 128.29 280.58 C 129.73 281.35 130.83 282.44 131.63 283.85 C 132.41 285.26 132.81 286.84 132.81 288.60 C 132.81 288.92 132.80 289.23 132.77 289.53 L 138.05 289.53 C 138.07 289.23 138.08 288.91 138.08 288.60 C 138.08 286.06 137.43 283.73 136.13 281.60 C 134.82 279.47 133.08 277.84 130.89 276.71 C 128.69 275.58 126.23 275.01 123.48 275.01 C 120.63 275.01 118.10 275.60 115.90 276.78 C 113.71 277.96 111.98 279.62 110.73 281.76 C 109.48 283.89 108.85 286.17 108.85 288.60 C 108.85 288.91 108.86 289.23 108.88 289.53 L 114.18 289.53 C 114.16 289.23 114.14 288.92 114.14 288.60  M 287.44 275.35 L 271.10 293.78 L 271.10 301.30 L 285.12 285.48 L 285.32 285.26 L 285.32 296.05 L 290.14 296.05 L 290.14 275.35 Z M 287.44 275.35  M 223.30 275.35 L 214.64 285.75 L 205.98 275.35 L 201.40 275.35 L 201.40 289.76 L 206.39 289.76 L 206.39 283.35 L 206.49 283.48 L 214.64 293.26 L 222.75 283.52 L 222.86 283.40 L 222.86 289.76 L 227.85 289.76 L 227.85 275.35 Z M 223.30 275.35  M 167.75 275.35 L 143.93 275.35 L 143.93 279.33 L 153.29 279.33 L 153.29 294.82 L 158.39 294.82 L 158.39 279.33 L 167.75 279.33 Z M 167.75 275.35  M 76.21 275.35 L 76.21 296.07 L 81.31 296.07 L 81.31 279.48 L 95.16 279.48 L 95.16 296.05 L 100.32 296.05 L 100.32 275.35 Z M 76.21 275.35  M 77.41 316.35 L 78.79 319.11 L 80.10 316.35 L 81.00 316.35 L 81.32 320.83 L 80.49 320.83 L 80.20 317.78 L 78.79 320.83 L 77.28 317.75 L 77.05 320.83 L 76.21 320.83 L 76.51 316.35 Z M 77.41 316.35  M 88.41 318.61 C 88.23 318.67 88.05 318.75 87.87 318.81 C 87.71 318.88 87.55 318.96 87.42 319.03 C 87.30 319.12 87.19 319.21 87.12 319.31 C 87.04 319.41 87.00 319.52 87.00 319.66 C 87.00 319.75 87.02 319.83 87.05 319.91 C 87.08 319.99 87.12 320.05 87.18 320.11 C 87.24 320.17 87.30 320.21 87.38 320.24 C 87.46 320.27 87.55 320.28 87.64 320.28 C 87.78 320.28 87.91 320.25 88.04 320.19 C 88.17 320.12 88.29 320.03 88.41 319.92 Z M 88.41 318.13 L 88.41 317.89 C 88.41 317.60 88.35 317.41 88.21 317.28 C 88.08 317.16 87.88 317.10 87.60 317.10 C 87.36 317.10 87.12 317.16 86.88 317.28 C 86.64 317.40 86.41 317.58 86.19 317.84 L 86.19 316.87 C 86.54 316.47 87.03 316.26 87.67 316.26 C 87.90 316.26 88.11 316.30 88.31 316.35 C 88.51 316.41 88.68 316.50 88.83 316.62 C 88.97 316.74 89.08 316.89 89.17 317.08 C 89.26 317.26 89.30 317.48 89.30 317.74 L 89.30 320.04 C 89.30 320.12 89.31 320.18 89.34 320.21 C 89.37 320.25 89.41 320.26 89.46 320.26 C 89.51 320.26 89.57 320.25 89.66 320.20 C 89.74 320.16 89.83 320.10 89.93 320.03 L 89.93 320.57 C 89.83 320.64 89.75 320.69 89.67 320.74 C 89.59 320.78 89.52 320.82 89.46 320.84 C 89.39 320.87 89.33 320.89 89.27 320.90 C 89.21 320.91 89.15 320.91 89.08 320.91 C 88.89 320.91 88.73 320.88 88.63 320.81 C 88.52 320.74 88.44 320.62 88.40 320.46 C 88.21 320.61 88.01 320.73 87.81 320.80 C 87.61 320.88 87.41 320.91 87.20 320.91 C 87.03 320.91 86.89 320.89 86.75 320.82 C 86.62 320.76 86.50 320.68 86.40 320.58 C 86.31 320.48 86.23 320.37 86.18 320.23 C 86.13 320.10 86.10 319.96 86.10 319.82 C 86.10 319.61 86.14 319.44 86.21 319.30 C 86.29 319.16 86.39 319.03 86.53 318.92 C 86.66 318.82 86.82 318.73 87.01 318.65 C 87.19 318.57 87.40 318.49 87.63 318.41 Z M 88.41 318.13  M 96.29 316.26 L 96.61 316.26 L 98.53 320.83 L 97.58 320.83 L 96.42 317.88 L 95.21 320.83 L 94.23 320.83 Z M 96.29 316.26  M 106.23 318.14 C 106.22 317.80 106.12 317.53 105.94 317.33 C 105.75 317.13 105.50 317.03 105.19 317.03 C 104.84 317.03 104.57 317.13 104.37 317.32 C 104.17 317.51 104.04 317.78 103.98 318.14 Z M 103.96 318.73 C 104.10 319.62 104.60 320.07 105.46 320.07 C 105.74 320.07 106.00 320.02 106.26 319.92 C 106.51 319.83 106.76 319.70 107.03 319.53 L 107.03 320.39 C 106.89 320.48 106.76 320.56 106.63 320.62 C 106.5 320.69 106.36 320.74 106.22 320.78 C 106.08 320.83 105.93 320.86 105.77 320.88 C 105.61 320.90 105.44 320.91 105.25 320.91 C 104.90 320.91 104.59 320.85 104.32 320.71 C 104.05 320.58 103.82 320.41 103.64 320.19 C 103.45 319.97 103.32 319.71 103.22 319.43 C 103.12 319.14 103.07 318.84 103.07 318.53 C 103.07 318.19 103.13 317.89 103.23 317.60 C 103.33 317.33 103.48 317.09 103.66 316.89 C 103.84 316.69 104.07 316.54 104.32 316.42 C 104.58 316.32 104.86 316.26 105.17 316.26 C 105.46 316.26 105.73 316.32 105.97 316.42 C 106.21 316.52 106.41 316.67 106.58 316.88 C 106.75 317.08 106.88 317.34 106.97 317.65 C 107.06 317.95 107.11 318.31 107.11 318.73 Z M 103.96 318.73  M 116.15 316.35 L 116.15 320.83 L 115.27 320.83 L 115.27 318.91 L 113.07 318.91 L 113.07 320.83 L 112.19 320.83 L 112.19 316.35 L 113.07 316.35 L 113.07 318.12 L 115.27 318.12 L 115.27 316.35 Z M 116.15 316.35  M 122.41 318.66 L 122.41 320.03 L 123.19 320.03 C 123.33 320.03 123.46 320.01 123.58 319.99 C 123.69 319.96 123.79 319.92 123.87 319.86 C 123.96 319.80 124.02 319.73 124.07 319.64 C 124.11 319.55 124.13 319.44 124.13 319.32 C 124.13 319.20 124.11 319.10 124.07 319.01 C 124.02 318.93 123.96 318.86 123.87 318.81 C 123.79 318.76 123.69 318.72 123.58 318.69 C 123.46 318.67 123.33 318.66 123.19 318.66 Z M 121.52 320.83 L 121.52 316.35 L 122.41 316.35 L 122.41 317.86 L 123.43 317.86 C 123.71 317.86 123.95 317.90 124.15 318 C 124.35 318.09 124.51 318.20 124.64 318.34 C 124.77 318.48 124.86 318.64 124.92 318.82 C 124.99 318.99 125.02 319.16 125.02 319.33 C 125.02 319.51 124.99 319.68 124.92 319.86 C 124.86 320.04 124.77 320.20 124.64 320.34 C 124.51 320.48 124.35 320.60 124.15 320.69 C 123.95 320.78 123.71 320.83 123.43 320.83 Z M 121.52 320.83  M 131.01 318.16 C 131.21 318.16 131.37 318.10 131.51 318.00 C 131.66 317.90 131.78 317.74 131.89 317.54 L 132.16 317.04 C 132.23 316.91 132.31 316.79 132.38 316.71 C 132.45 316.62 132.53 316.54 132.61 316.49 C 132.69 316.44 132.79 316.40 132.89 316.38 C 132.99 316.36 133.10 316.35 133.23 316.35 L 133.42 316.35 L 133.42 317.15 L 133.22 317.15 C 133.12 317.15 133.03 317.18 132.98 317.23 C 132.92 317.29 132.86 317.36 132.81 317.45 L 132.58 317.86 C 132.53 317.96 132.48 318.05 132.42 318.11 C 132.36 318.18 132.31 318.24 132.25 318.28 C 132.19 318.33 132.13 318.37 132.07 318.41 C 132.00 318.44 131.93 318.47 131.85 318.50 C 131.96 318.53 132.06 318.57 132.15 318.63 C 132.24 318.68 132.33 318.75 132.41 318.83 C 132.5 318.91 132.58 319.01 132.66 319.13 C 132.74 319.25 132.82 319.40 132.91 319.56 L 133.59 320.83 L 132.62 320.83 L 132.01 319.61 C 131.87 319.33 131.71 319.14 131.53 319.02 C 131.35 318.91 131.17 318.85 131.00 318.85 L 130.89 318.85 L 130.89 320.83 L 130.01 320.83 L 130.01 316.35 L 130.89 316.35 L 130.89 318.16 Z M 131.01 318.16  M 141.57 317.96 L 139 320.91 L 138.49 320.91 L 138.49 316.35 L 139.38 316.35 L 139.38 319.40 L 141.98 316.35 L 142.46 316.35 L 142.46 320.83 L 141.57 320.83 Z M 141.57 317.96  M 149.09 314.42 C 149.13 314.62 149.23 314.77 149.36 314.89 C 149.47 314.99 149.64 315.04 149.86 315.04 C 150.05 315.04 150.21 314.99 150.32 314.89 C 150.44 314.79 150.51 314.64 150.56 314.42 L 151.25 314.42 C 151.17 314.84 151.01 315.16 150.77 315.38 C 150.53 315.60 150.22 315.71 149.85 315.71 C 149.46 315.71 149.14 315.60 148.90 315.38 C 148.66 315.16 148.50 314.84 148.42 314.42 Z M 150.91 317.96 L 148.33 320.91 L 147.82 320.91 L 147.82 316.35 L 148.71 316.35 L 148.71 319.40 L 151.31 316.35 L 151.79 316.35 L 151.79 320.83 L 150.91 320.83 Z M 150.91 317.96  M 167.39 320.66 C 167.32 320.69 167.23 320.73 167.13 320.76 C 167.02 320.79 166.91 320.82 166.79 320.84 C 166.67 320.86 166.55 320.88 166.42 320.89 C 166.30 320.91 166.18 320.91 166.06 320.91 C 165.73 320.91 165.42 320.86 165.14 320.75 C 164.87 320.64 164.62 320.48 164.42 320.28 C 164.23 320.09 164.07 319.85 163.96 319.58 C 163.85 319.30 163.79 319.00 163.79 318.67 C 163.79 318.31 163.84 317.97 163.95 317.68 C 164.05 317.38 164.20 317.13 164.39 316.92 C 164.58 316.71 164.81 316.55 165.08 316.43 C 165.36 316.32 165.66 316.26 166.00 316.26 C 166.14 316.26 166.25 316.27 166.36 316.28 C 166.48 316.30 166.58 316.32 166.68 316.35 C 166.78 316.37 166.89 316.41 166.99 316.44 C 167.09 316.48 167.19 316.53 167.30 316.57 L 167.30 317.52 C 167.17 317.44 167.05 317.36 166.94 317.31 C 166.83 317.25 166.73 317.21 166.64 317.17 C 166.53 317.14 166.44 317.11 166.35 317.10 C 166.25 317.09 166.16 317.08 166.06 317.08 C 165.86 317.08 165.67 317.12 165.51 317.19 C 165.34 317.26 165.19 317.37 165.08 317.50 C 164.96 317.63 164.86 317.79 164.80 317.98 C 164.73 318.16 164.69 318.37 164.69 318.59 C 164.69 318.83 164.73 319.03 164.80 319.22 C 164.87 319.40 164.98 319.55 165.11 319.68 C 165.25 319.81 165.40 319.91 165.58 319.98 C 165.78 320.04 165.98 320.08 166.21 320.08 C 166.40 320.08 166.59 320.05 166.78 320.00 C 166.96 319.96 167.17 319.88 167.39 319.78 Z M 167.39 320.66  M 173.34 318.89 L 173.34 320.03 L 174.15 320.03 C 174.26 320.03 174.36 320.02 174.46 320.00 C 174.55 319.98 174.63 319.94 174.70 319.89 C 174.77 319.85 174.82 319.79 174.86 319.71 C 174.90 319.64 174.92 319.55 174.92 319.45 C 174.92 319.35 174.89 319.27 174.84 319.20 C 174.79 319.13 174.72 319.07 174.62 319.02 C 174.53 318.98 174.42 318.94 174.30 318.92 C 174.17 318.90 174.04 318.89 173.89 318.89 Z M 173.34 317.15 L 173.34 318.30 L 174.01 318.30 C 174.26 318.30 174.45 318.25 174.59 318.16 C 174.74 318.06 174.81 317.89 174.81 317.65 C 174.81 317.56 174.78 317.48 174.73 317.42 C 174.68 317.35 174.62 317.30 174.54 317.26 C 174.46 317.22 174.38 317.19 174.28 317.17 C 174.19 317.16 174.10 317.15 174.01 317.15 Z M 172.46 320.83 L 172.46 316.35 L 174.15 316.35 C 174.39 316.35 174.61 316.38 174.80 316.44 C 175 316.49 175.16 316.57 175.30 316.68 C 175.43 316.78 175.53 316.91 175.60 317.06 C 175.68 317.20 175.71 317.36 175.71 317.54 C 175.71 317.67 175.69 317.78 175.66 317.90 C 175.62 318.00 175.57 318.10 175.51 318.18 C 175.44 318.27 175.37 318.34 175.30 318.41 C 175.22 318.46 175.14 318.51 175.05 318.55 C 175.16 318.60 175.25 318.65 175.34 318.71 C 175.44 318.76 175.52 318.83 175.59 318.91 C 175.66 319 175.72 319.09 175.76 319.20 C 175.80 319.31 175.82 319.44 175.82 319.58 C 175.82 319.74 175.80 319.89 175.74 320.03 C 175.69 320.19 175.60 320.32 175.48 320.44 C 175.36 320.55 175.21 320.65 175.01 320.72 C 174.82 320.79 174.58 320.83 174.30 320.83 Z M 172.46 320.83  M 183.88 318.14 C 183.87 317.80 183.77 317.53 183.58 317.33 C 183.40 317.13 183.15 317.03 182.83 317.03 C 182.49 317.03 182.22 317.13 182.02 317.32 C 181.82 317.51 181.69 317.78 181.63 318.14 Z M 181.61 318.73 C 181.75 319.62 182.25 320.07 183.11 320.07 C 183.39 320.07 183.65 320.02 183.91 319.92 C 184.16 319.83 184.42 319.70 184.68 319.53 L 184.68 320.39 C 184.54 320.48 184.41 320.56 184.28 320.62 C 184.15 320.69 184.01 320.74 183.87 320.78 C 183.73 320.83 183.58 320.86 183.42 320.88 C 183.26 320.90 183.08 320.91 182.89 320.91 C 182.55 320.91 182.24 320.85 181.97 320.71 C 181.70 320.58 181.47 320.41 181.29 320.19 C 181.10 319.97 180.96 319.71 180.87 319.43 C 180.77 319.14 180.73 318.84 180.73 318.53 C 180.73 318.19 180.78 317.89 180.88 317.60 C 180.98 317.33 181.12 317.09 181.31 316.89 C 181.49 316.69 181.71 316.54 181.97 316.42 C 182.23 316.32 182.51 316.26 182.82 316.26 C 183.11 316.26 183.38 316.32 183.62 316.42 C 183.86 316.52 184.06 316.67 184.23 316.88 C 184.40 317.08 184.53 317.34 184.62 317.65 C 184.71 317.95 184.76 318.31 184.76 318.73 Z M 181.61 318.73  M 193.30 316.35 L 193.30 320.83 L 192.41 320.83 L 192.41 318.84 C 192.35 318.89 192.27 318.95 192.17 319.00 C 192.07 319.05 191.96 319.09 191.85 319.13 C 191.73 319.17 191.62 319.20 191.5 319.22 C 191.37 319.24 191.26 319.25 191.14 319.25 C 190.57 319.25 190.16 319.10 189.89 318.82 C 189.61 318.53 189.48 318.08 189.48 317.47 L 189.48 316.35 L 190.36 316.35 L 190.36 317.48 C 190.36 317.68 190.38 317.85 190.42 317.98 C 190.46 318.11 190.51 318.21 190.59 318.28 C 190.67 318.35 190.77 318.40 190.89 318.42 C 191.01 318.44 191.15 318.45 191.31 318.45 C 191.42 318.45 191.52 318.44 191.63 318.42 C 191.74 318.41 191.85 318.38 191.94 318.35 C 192.05 318.32 192.14 318.27 192.22 318.23 C 192.30 318.17 192.36 318.12 192.41 318.07 L 192.41 316.35 Z M 193.30 316.35  M 202.63 316.35 L 202.63 320.83 L 201.75 320.83 L 201.75 318.91 L 199.55 318.91 L 199.55 320.83 L 198.67 320.83 L 198.67 316.35 L 199.55 316.35 L 199.55 318.12 L 201.75 318.12 L 201.75 316.35 Z M 202.63 316.35  M 210.06 317.06 C 209.85 317.06 209.66 317.10 209.48 317.17 C 209.31 317.25 209.15 317.35 209.02 317.48 C 208.89 317.61 208.79 317.77 208.72 317.95 C 208.65 318.13 208.62 318.33 208.62 318.54 C 208.62 318.78 208.65 319 208.72 319.19 C 208.79 319.38 208.89 319.55 209.01 319.69 C 209.14 319.82 209.30 319.93 209.47 320.00 C 209.65 320.08 209.85 320.12 210.06 320.12 C 210.29 320.12 210.50 320.08 210.69 320.01 C 210.88 319.93 211.04 319.83 211.17 319.69 C 211.30 319.56 211.41 319.40 211.48 319.20 C 211.55 319.01 211.58 318.80 211.58 318.55 C 211.58 318.33 211.54 318.14 211.47 317.96 C 211.39 317.77 211.29 317.62 211.15 317.48 C 211.02 317.35 210.86 317.25 210.67 317.17 C 210.48 317.10 210.28 317.06 210.06 317.06 M 210.07 316.26 C 210.42 316.26 210.75 316.32 211.04 316.43 C 211.33 316.55 211.59 316.71 211.81 316.91 C 212.03 317.11 212.19 317.35 212.31 317.63 C 212.43 317.91 212.49 318.21 212.49 318.55 C 212.49 318.90 212.43 319.22 212.31 319.51 C 212.19 319.80 212.03 320.05 211.82 320.26 C 211.60 320.47 211.35 320.63 211.05 320.74 C 210.76 320.85 210.43 320.91 210.07 320.91 C 209.73 320.91 209.41 320.85 209.12 320.74 C 208.83 320.62 208.58 320.45 208.37 320.25 C 208.16 320.03 208.00 319.79 207.89 319.5 C 207.77 319.21 207.71 318.89 207.71 318.55 C 207.71 318.23 207.77 317.92 207.89 317.65 C 208.01 317.37 208.18 317.13 208.39 316.92 C 208.60 316.72 208.85 316.56 209.14 316.44 C 209.42 316.32 209.73 316.26 210.07 316.26  M 218.86 314.42 C 218.91 314.62 219 314.77 219.14 314.89 C 219.25 314.99 219.41 315.04 219.63 315.04 C 219.82 315.04 219.98 314.99 220.09 314.89 C 220.21 314.79 220.29 314.64 220.33 314.42 L 221.02 314.42 C 220.94 314.84 220.78 315.16 220.54 315.38 C 220.30 315.60 219.99 315.71 219.62 315.71 C 219.23 315.71 218.92 315.60 218.67 315.38 C 218.43 315.16 218.27 314.84 218.19 314.42 Z M 220.67 317.96 L 218.10 320.91 L 217.60 320.91 L 217.60 316.35 L 218.48 316.35 L 218.48 319.40 L 221.08 316.35 L 221.56 316.35 L 221.56 320.83 L 220.67 320.83 Z M 220.67 317.96  M 234.33 318.85 L 234.33 318.16 C 234.58 318.16 234.80 318.16 234.99 318.14 C 235.18 318.13 235.33 318.10 235.46 318.05 C 235.58 318.01 235.67 317.95 235.73 317.87 C 235.79 317.80 235.83 317.69 235.83 317.57 C 235.83 317.40 235.74 317.28 235.58 317.19 C 235.42 317.10 235.18 317.06 234.88 317.06 C 234.60 317.06 234.34 317.10 234.11 317.18 C 233.87 317.26 233.67 317.35 233.50 317.45 L 233.50 316.69 C 233.58 316.63 233.68 316.58 233.80 316.53 C 233.92 316.48 234.05 316.43 234.19 316.39 C 234.33 316.35 234.46 316.32 234.60 316.30 C 234.74 316.28 234.87 316.26 234.98 316.26 C 235.21 316.26 235.44 316.29 235.65 316.34 C 235.86 316.39 236.05 316.46 236.20 316.56 C 236.36 316.66 236.49 316.78 236.58 316.92 C 236.67 317.07 236.72 317.23 236.72 317.42 C 236.72 317.68 236.64 317.91 236.48 318.09 C 236.32 318.28 236.11 318.40 235.83 318.45 C 235.96 318.48 236.08 318.52 236.19 318.58 C 236.31 318.64 236.42 318.73 236.51 318.82 C 236.60 318.92 236.68 319.03 236.74 319.16 C 236.79 319.28 236.82 319.42 236.82 319.58 C 236.82 319.84 236.76 320.06 236.65 320.23 C 236.54 320.41 236.39 320.54 236.21 320.64 C 236.02 320.75 235.82 320.82 235.58 320.86 C 235.35 320.90 235.12 320.92 234.89 320.92 C 234.80 320.92 234.68 320.92 234.54 320.90 C 234.40 320.89 234.25 320.86 234.10 320.83 C 233.95 320.80 233.81 320.75 233.68 320.70 C 233.54 320.64 233.44 320.58 233.37 320.50 L 233.37 319.65 C 233.46 319.72 233.57 319.78 233.69 319.84 C 233.81 319.90 233.92 319.95 234.05 319.99 C 234.17 320.03 234.30 320.07 234.42 320.09 C 234.54 320.11 234.65 320.12 234.74 320.12 C 235.11 320.12 235.40 320.07 235.60 319.96 C 235.81 319.86 235.91 319.69 235.91 319.46 C 235.91 319.35 235.88 319.26 235.82 319.18 C 235.76 319.10 235.67 319.04 235.57 318.99 C 235.47 318.94 235.36 318.91 235.23 318.89 C 235.10 318.86 234.97 318.85 234.83 318.85 Z M 234.33 318.85  M 243.71 318.61 C 243.53 318.67 243.35 318.75 243.17 318.81 C 243.00 318.88 242.85 318.96 242.73 319.03 C 242.60 319.12 242.49 319.21 242.42 319.31 C 242.34 319.41 242.30 319.52 242.30 319.66 C 242.30 319.75 242.32 319.83 242.35 319.91 C 242.38 319.99 242.42 320.05 242.48 320.11 C 242.54 320.17 242.60 320.21 242.68 320.24 C 242.76 320.27 242.85 320.28 242.94 320.28 C 243.08 320.28 243.21 320.25 243.34 320.19 C 243.47 320.12 243.59 320.03 243.71 319.92 Z M 243.71 318.13 L 243.71 317.89 C 243.71 317.60 243.65 317.41 243.51 317.28 C 243.38 317.16 243.18 317.10 242.91 317.10 C 242.66 317.10 242.42 317.16 242.18 317.28 C 241.94 317.40 241.71 317.58 241.5 317.84 L 241.5 316.87 C 241.84 316.47 242.33 316.26 242.98 316.26 C 243.20 316.26 243.41 316.30 243.61 316.35 C 243.81 316.41 243.98 316.50 244.13 316.62 C 244.27 316.74 244.39 316.89 244.47 317.08 C 244.55 317.26 244.60 317.48 244.60 317.74 L 244.60 320.04 C 244.60 320.12 244.61 320.18 244.64 320.21 C 244.67 320.25 244.71 320.26 244.76 320.26 C 244.81 320.26 244.87 320.25 244.96 320.20 C 245.04 320.16 245.14 320.10 245.23 320.03 L 245.23 320.57 C 245.14 320.64 245.05 320.69 244.97 320.74 C 244.89 320.78 244.82 320.82 244.76 320.84 C 244.69 320.87 244.63 320.89 244.57 320.90 C 244.51 320.91 244.45 320.91 244.38 320.91 C 244.19 320.91 244.04 320.88 243.93 320.81 C 243.82 320.74 243.75 320.62 243.70 320.46 C 243.51 320.61 243.31 320.73 243.11 320.80 C 242.91 320.88 242.71 320.91 242.50 320.91 C 242.33 320.91 242.19 320.89 242.05 320.82 C 241.92 320.76 241.80 320.68 241.70 320.58 C 241.60 320.48 241.53 320.37 241.48 320.23 C 241.43 320.10 241.41 319.96 241.41 319.82 C 241.41 319.61 241.44 319.44 241.51 319.30 C 241.59 319.16 241.69 319.03 241.83 318.92 C 241.96 318.82 242.12 318.73 242.31 318.65 C 242.5 318.57 242.70 318.49 242.93 318.41 Z M 243.71 318.13  M 250.99 318.89 L 250.99 320.03 L 251.80 320.03 C 251.91 320.03 252.01 320.02 252.10 320.00 C 252.20 319.98 252.28 319.94 252.35 319.89 C 252.42 319.85 252.47 319.79 252.51 319.71 C 252.55 319.64 252.57 319.55 252.57 319.45 C 252.57 319.35 252.54 319.27 252.49 319.20 C 252.44 319.13 252.37 319.07 252.27 319.02 C 252.18 318.98 252.07 318.94 251.95 318.92 C 251.82 318.90 251.69 318.89 251.54 318.89 Z M 250.99 317.15 L 250.99 318.30 L 251.66 318.30 C 251.91 318.30 252.10 318.25 252.24 318.16 C 252.39 318.06 252.46 317.89 252.46 317.65 C 252.46 317.56 252.43 317.48 252.39 317.42 C 252.33 317.35 252.27 317.30 252.19 317.26 C 252.12 317.22 252.03 317.19 251.94 317.17 C 251.84 317.16 251.75 317.15 251.66 317.15 Z M 250.11 320.83 L 250.11 316.35 L 251.80 316.35 C 252.04 316.35 252.26 316.38 252.45 316.44 C 252.64 316.49 252.81 316.57 252.94 316.68 C 253.08 316.78 253.18 316.91 253.26 317.06 C 253.33 317.20 253.37 317.36 253.37 317.54 C 253.37 317.67 253.35 317.78 253.31 317.90 C 253.27 318.00 253.22 318.10 253.16 318.18 C 253.10 318.27 253.03 318.34 252.94 318.41 C 252.87 318.46 252.79 318.51 252.71 318.55 C 252.80 318.60 252.90 318.65 253 318.71 C 253.08 318.76 253.17 318.83 253.24 318.91 C 253.31 319 253.37 319.09 253.41 319.20 C 253.45 319.31 253.47 319.44 253.47 319.58 C 253.47 319.74 253.45 319.89 253.39 320.03 C 253.34 320.19 253.25 320.32 253.13 320.44 C 253.01 320.55 252.85 320.65 252.66 320.72 C 252.47 320.79 252.23 320.83 251.95 320.83 Z M 250.11 320.83  M 260.67 317.06 C 260.47 317.06 260.28 317.10 260.10 317.17 C 259.92 317.25 259.77 317.35 259.64 317.48 C 259.51 317.61 259.41 317.77 259.34 317.95 C 259.26 318.13 259.23 318.33 259.23 318.54 C 259.23 318.78 259.26 319 259.33 319.19 C 259.41 319.38 259.50 319.55 259.63 319.69 C 259.76 319.82 259.91 319.93 260.09 320.00 C 260.26 320.08 260.46 320.12 260.67 320.12 C 260.91 320.12 261.12 320.08 261.31 320.01 C 261.5 319.93 261.66 319.83 261.79 319.69 C 261.92 319.56 262.02 319.40 262.09 319.20 C 262.16 319.01 262.20 318.80 262.20 318.55 C 262.20 318.33 262.16 318.14 262.08 317.96 C 262.01 317.77 261.90 317.62 261.77 317.48 C 261.63 317.35 261.47 317.25 261.29 317.17 C 261.10 317.10 260.90 317.06 260.67 317.06 M 260.69 316.26 C 261.03 316.26 261.36 316.32 261.66 316.43 C 261.95 316.55 262.21 316.71 262.42 316.91 C 262.64 317.11 262.81 317.35 262.93 317.63 C 263.05 317.91 263.11 318.21 263.11 318.55 C 263.11 318.90 263.05 319.22 262.93 319.51 C 262.81 319.80 262.65 320.05 262.43 320.26 C 262.22 320.47 261.97 320.63 261.67 320.74 C 261.37 320.85 261.05 320.91 260.69 320.91 C 260.34 320.91 260.03 320.85 259.74 320.74 C 259.45 320.62 259.20 320.45 258.99 320.25 C 258.78 320.03 258.62 319.79 258.50 319.5 C 258.39 319.21 258.33 318.89 258.33 318.55 C 258.33 318.23 258.39 317.92 258.51 317.65 C 258.62 317.37 258.79 317.13 259.00 316.92 C 259.22 316.72 259.47 316.56 259.75 316.44 C 260.04 316.32 260.35 316.26 260.69 316.26  M 271.10 320.03 L 270.04 317.68 L 268.95 320.03 Z M 272.40 321.83 L 271.52 321.83 L 271.52 320.83 L 268.55 320.83 L 268.55 321.83 L 267.66 321.83 L 267.66 320.03 L 268.03 320.03 L 269.85 316.26 L 270.34 316.26 L 272.03 320.03 L 272.40 320.03 Z M 272.40 321.83  M 280.33 317.96 L 277.75 320.91 L 277.25 320.91 L 277.25 316.35 L 278.14 316.35 L 278.14 319.40 L 280.74 316.35 L 281.21 316.35 L 281.21 320.83 L 280.33 320.83 Z M 280.33 317.96  M 287.55 318.16 C 287.75 318.16 287.91 318.10 288.05 318.00 C 288.19 317.90 288.32 317.74 288.42 317.54 L 288.69 317.04 C 288.77 316.91 288.84 316.79 288.91 316.71 C 288.99 316.62 289.07 316.54 289.15 316.49 C 289.23 316.44 289.32 316.40 289.42 316.38 C 289.52 316.36 289.64 316.35 289.77 316.35 L 289.96 316.35 L 289.96 317.15 L 289.76 317.15 C 289.65 317.15 289.57 317.18 289.51 317.23 C 289.46 317.29 289.40 317.36 289.35 317.45 L 289.12 317.86 C 289.07 317.96 289.01 318.05 288.96 318.11 C 288.90 318.18 288.84 318.24 288.78 318.28 C 288.73 318.33 288.67 318.37 288.60 318.41 C 288.53 318.44 288.46 318.47 288.39 318.50 C 288.5 318.53 288.60 318.57 288.69 318.63 C 288.78 318.68 288.87 318.75 288.95 318.83 C 289.03 318.91 289.11 319.01 289.19 319.13 C 289.28 319.25 289.36 319.40 289.45 319.56 L 290.13 320.83 L 289.16 320.83 L 288.55 319.61 C 288.41 319.33 288.25 319.14 288.07 319.02 C 287.89 318.91 287.71 318.85 287.54 318.85 L 287.43 318.85 L 287.43 320.83 L 286.54 320.83 L 286.54 316.35 L 287.43 316.35 L 287.43 318.16 Z M 287.55 318.16 "/></svg></div>
+    <ul>
+      <li><button class="bare tl ul-fg" data-go="offer">Условия покупки</button></li><li><a class="bare tl ul-fg" href="seller.html">Контакты и реквизиты</a></li>
+      <li><button class="bare tl ul-fg" data-go="privacy">Политика обработки данных</button></li>
+      <li><button class="bare tl ul-fg" data-go="feedback">Обратная связь</button></li>
+    </ul>
+  </footer>
+  <div class="copy"><span>© 2026 МсЗ “Потемки”</span><a href="mailto:researchzarina@gmail.com">researchzarina@gmail.com</a></div>
+</div>
+
+<div class="menu" id="menu" hidden>
+  <div class="wrap">
+    <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px"><div class="logo"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="247.48 95.13 346.60 45.01"><path fill="currentColor" d="M 435.82 139.13 L 416.58 139.13 L 416.58 132.72 L 435.82 132.72 Z M 435.82 139.13  M 435.82 121.13 L 416.58 121.13 L 416.58 114.72 L 435.82 114.72 Z M 435.82 121.13  M 416.58 103.09 L 435.82 103.09 L 435.82 96.68 L 408.37 96.68 L 408.37 108.78 L 416.58 108.78 Z M 416.58 103.09  M 516.40 96.68 L 508.32 96.68 L 508.32 108.78 L 516.40 108.78 Z M 516.40 96.68  M 562.41 96.68 L 554.39 96.68 L 554.39 108.78 L 562.41 108.78 Z M 562.41 96.68  M 536.67 128.44 C 535.17 125.61 533.75 123.36 532.39 121.62 C 532.10 121.27 531.82 120.90 531.55 120.59 C 530.06 118.91 528.40 117.66 526.58 116.83 C 526.67 116.65 526.75 116.47 526.83 116.30 C 528.99 115.23 530.78 113.10 532.20 109.92 C 532.28 109.74 532.37 109.57 532.45 109.38 C 533.30 107.40 534.01 106.04 534.59 105.31 C 535.17 104.58 535.85 104.07 536.63 103.78 C 537.41 103.48 538.63 103.33 540.29 103.33 L 540.29 96.80 C 539.72 96.72 539.05 96.68 538.25 96.68 C 536.12 96.68 534.37 96.94 532.98 97.47 C 531.59 98 530.40 98.83 529.39 99.99 C 528.39 101.14 527.31 103.03 526.16 105.64 C 525.33 107.58 524.5 109.14 523.67 110.29 C 522.83 111.45 521.94 112.29 520.99 112.82 C 520.04 113.34 518.65 113.63 516.83 113.66 L 516.40 113.66 L 516.40 125.77 L 516.83 125.77 C 518.65 125.73 520.04 125.44 520.99 124.92 C 521.89 124.42 522.74 123.63 523.53 122.57 C 523.88 122.90 524.23 123.26 524.56 123.66 C 525.48 124.76 526.46 126.23 527.48 128.04 C 527.69 128.41 527.89 128.77 528.10 129.16 L 528.57 130.06 L 533.33 139.14 L 542.42 139.14 Z M 536.67 128.44  M 309.57 118.02 C 309.57 115.17 310.19 112.62 311.44 110.37 C 312.68 108.12 314.45 106.37 316.76 105.12 C 319.07 103.87 321.67 103.24 324.57 103.24 C 327.46 103.24 330.05 103.86 332.36 105.11 C 334.67 106.35 336.47 108.10 337.74 110.37 C 339.01 112.64 339.65 115.19 339.65 118.02 C 339.65 118.53 339.62 119.03 339.58 119.53 L 348.08 119.53 C 348.12 119.03 348.14 118.53 348.14 118.02 C 348.14 113.93 347.08 110.17 344.99 106.74 C 342.89 103.31 340.08 100.69 336.55 98.86 C 333.01 97.04 329.04 96.13 324.62 96.13 C 320.03 96.13 315.96 97.08 312.41 98.98 C 308.87 100.89 306.09 103.56 304.08 107.00 C 302.06 110.44 301.06 114.11 301.06 118.02 C 301.06 118.53 301.07 119.03 301.10 119.53 L 309.64 119.53 C 309.60 119.03 309.57 118.53 309.57 118.02  M 588.73 96.68 L 562.41 126.37 L 562.41 138.47 L 584.99 113 L 585.31 112.64 L 585.31 130.02 L 593.07 130.02 L 593.07 96.68 Z M 588.73 96.68  M 485.41 96.68 L 471.46 113.42 L 457.51 96.68 L 450.12 96.68 L 450.12 119.90 L 458.16 119.90 L 458.16 109.57 L 458.33 109.76 L 471.46 125.53 L 484.53 109.84 L 484.69 109.64 L 484.69 119.90 L 492.73 119.90 L 492.73 96.68 Z M 485.41 96.68  M 395.92 96.68 L 357.56 96.68 L 357.56 103.09 L 372.64 103.09 L 372.64 128.04 L 380.86 128.04 L 380.86 103.09 L 395.92 103.09 Z M 395.92 96.68  M 248.47 96.68 L 248.47 130.06 L 256.69 130.06 L 256.69 103.33 L 279 103.33 L 279 130.02 L 287.31 130.02 L 287.31 96.68 Z M 248.47 96.68 "/></svg></div><button class="pill" id="menuClose">Закрыть</button></div>
+    <div class="menu__grid">
+      <div><h4>Свечи</h4><ul id="menu-types">
+        <li><button class="bare tl link-out" data-go="catalog">Весь каталог</button></li></ul></div>
+      <div><h4>Читать</h4><ul>
+        <li><button class="bare tl" data-go="journal">В огне</button></li>
+        <li><button class="bare tl" data-go="care">Уход за свечой</button></li></ul></div>
+      <div><h4>О нас</h4><ul>
+        <li><button class="bare tl" data-go="about">О заводе</button></li>
+        <li><button class="bare tl" data-go="delivery">Доставка и оплата</button></li>
+        <li><button class="bare tl" data-go="richter">Потемки × Рихтер</button></li>
+        <li><button class="bare tl" data-go="special">Спецзаказы и опт</button></li>
+        <li><a class="bare tl" href="seller.html">Контакты</a></li></ul></div>
+    </div>
+  </div>
+</div>
+
+<div class="scrim" id="scrim" hidden></div>
+<aside class="drawer" id="drawer" aria-label="Корзина" hidden>
+  <div class="drawer__head"><span class="h3">Корзина</span><button class="pill" id="cartClose">Закрыть</button></div>
+  <div class="drawer__list" id="cartList"></div>
+  <div id="cartSum"></div>
+</aside>
+<div class="toast pill pill--dark" id="toast" role="status"></div>
+
+<script>
+const IMG={"taper-single": "images/taper-single.jpg?v=c2d01806a0e8", "flames": "images/flames.jpg?v=92e7f766ea07", "dinner-tall": "images/dinner-tall.jpg?v=1448b5392b3e", "pillar": "images/pillar.jpg?v=8e222c195a3d", "jar": "images/jar.jpg?v=581954e4533d", "dinner": "images/dinner.jpg?v=e7d08e9fbbe9", "white-set": "images/white-set.jpg?v=124e726289db", "rose": "images/rose.jpg?v=69a9b79484cd", "pink-real": "images/pink-real.jpg?v=69f9ac70d132", "open-rose": "images/open-rose.jpg?v=c963d67f64d0", "book": "images/book.jpg?v=7471269beff1", "egg-pair": "images/egg-pair.jpg?v=028f1b55643b", "pillar-75": "images/pillar-75.jpg?v=a27e1b97eaf5", "pillar-10": "images/pillar-10.jpg?v=a1086fc26176", "pillar-12": "images/pillar-12.jpg?v=40a7e50c2482", "pillar-15": "images/pillar-15.jpg?v=247cb48c1080", "pillar-set": "images/pillar-set.jpg?v=6bbfa7e43435", "richter-4206": "images/richter-4206.jpg?v=8fd6612cc5e9", "richter-4208": "images/richter-4208.jpg?v=6a69157ef578", "richter-4209": "images/richter-4209.jpg?v=14b6f6246c09", "richter-4211": "images/richter-4211.jpg?v=5cb342cd5418", "richter-4212": "images/richter-4212.jpg?v=219f359023cf", "richter-4215": "images/richter-4215.jpg?v=e04c5338613e", "richter-4216": "images/richter-4216.jpg?v=dab92d63d0fb", "richter-4218": "images/richter-4218.jpg?v=b1fcda1a1853", "richter-instruction": "images/richter-instruction.png?v=50d4b69de6da"};
+const TEX={"emblem": "images/emblem.png?v=fccf82de6fdc"};
+
+
+const COLS={main:"Простые свечи",special:"Специальная коллекция"};
+const TYPES={table:"Столовые",pillar:"Столбики",aroma:"Аромасвечи",shape:"Яйца",thin:"Тонкие"};
+document.getElementById("menu-types").insertAdjacentHTML("afterbegin",Object.entries(TYPES).map(([key,title])=>
+  `<li><button class="bare tl" data-go="catalog" data-type="${key}">${title}</button></li>`).join(""));
+
+const pillarSizes=[["7,5",110,750],["10",155,950],["12",200,1150],["15",250,1350]];
+// Время оценено по массе относительно столбика 12 см.
+const referenceWeight=pillarSizes.find(([height])=>height==="12")[1];
+const referenceHours=30;
+const pillars=pillarSizes.map(([height,weight,price])=>({
+  id:"p5"+height.replace(",",""),name:"Свеча-столбик 5×"+height+" см",height,
+  price,weight,burn:height==="12"?referenceHours+" часов и более":"Около "+Math.round(weight*referenceHours/referenceWeight)+" часов",
+  col:"main",type:"pillar",img:"pillar-"+height.replace(",",""),
+  mat:"Пчелиный воск, хлопковый фитиль",size:"Диаметр 5 см, высота "+height+" см",
+  ...(height==="12"?{photos:["pillar"]}:{})
+}));
+const P=[
+ {id:"t20",name:"Столовая свеча 20 см",col:"main",type:"table",price:350,img:"dinner",photos:["taper-single"],weight:50,burn:"4–6 часов и более",height:20},
+ {id:"t25",name:"Столовая свеча 25 см",col:"main",type:"table",price:450,img:"dinner-tall",weight:80,burn:"5–7 часов и более",height:25},
+ ...pillars,
+ {id:"pillar-set",name:"Набор из четырех столбиков",col:"main",type:"pillar",img:"pillar-set",price:4000,
+  weight:pillars.reduce((sum,p)=>sum+p.weight,0),lead:"По одной свече каждой высоты."},
+ {id:"jar",name:"Аромасвеча в банке",col:"main",type:"aroma",img:"jar",variants:{
+   rose:{label:"Роза",price:3200,origin:"🇬🇧 UK",country:"Великобритания",photos:["rose","open-rose","book"],
+     lead:"В аромате — целая роза, от нежных лепестков до свежего среза на стебле. Свеча наполняет комнату цветочным ароматом и помогает приглушить посторонние запахи.",
+     notes:[["Верхние ноты","Базилик, грейпфрут"],["Средние ноты","Роза, магнолия"],["Базовые ноты","Пачули"]]},
+   pine:{label:"Хвоя",price:3100,origin:"🇸🇪 SE",country:"Швеция",
+     lead:"Пахнет свежесрезанными сосновыми ветками, корицей и конфетами. Даже в середине лета этот аромат напоминает о зимних праздниках.",
+     notes:[["Ноты аромата","Сосновые иголки, корица, амбра, сладкие конфеты"]]}
+ }},
+ {id:"egg",name:"Яйцо большое",col:"special",type:"shape",img:"egg-pair",photos:["egg-pair"],eggSize:"Большое",height:9,weight:175,burn:"Около 20 часов",price:1500},
+ {id:"egg-small",name:"Яйцо маленькое",col:"special",type:"shape",img:"egg-pair",photos:["egg-pair"],eggSize:"Маленькое",height:7,weight:55,burn:"Около 9 часов",price:900},
+ {id:"eggs",name:"Набор из шести свечей-яиц",col:"special",type:"shape",img:"white-set",availability:"В продаже в январе 2027 года"},
+ {id:"thin",name:"Тонкие свечи",col:"special",type:"thin",img:"pink-real",
+  lead:"Фитиль хлопковый. У части свечей кончики фитилей тронуты золотой поталью.",
+  variants:{12:{label:"12 шт.",price:1100},24:{label:"24 шт.",price:2100},36:{label:"36 шт.",price:3000}}}
+];
+
+const FREE=7000, SHIP=650;
+const byId=k=>P.find(p=>p.id===String(k).split("~")[0]);
+const hasWax=p=>p.type==="table"||p.type==="pillar";
+const firstVariant=p=>Object.keys(p.variants||{})[0];
+function product(p,variant){
+  if(!p.variants)return p;
+  const key=Object.hasOwn(p.variants,variant)?variant:firstVariant(p);
+  const opt=p.variants[key];
+  return {...p,...opt,variant:key,name:p.type==="aroma"?`Аромасвеча «${opt.label}»`:`Тонкие свечи, ${opt.label}`};
+}
+const cartProduct=k=>product(byId(k),k.split("~")[1]);
+function sku(p){
+  if(!p.price||p.availability)return null;
+  return p.id+(p.variant?"~"+p.variant:hasWax(p)?"~bee":"");
+}
+
+function cartTotals(cart){
+  const sub=Object.entries(cart).reduce((sum,[id,q])=>sum+cartProduct(id).price*q,0);
+  const ship=sub===0||sub>=FREE?0:SHIP;
+  return {sub,ship,total:sub+ship};
+}
+
+// Один и тот же каталог в браузере и в обработчике заказов.
+if(typeof module!=="undefined" && module.exports){
+  module.exports={P,product,sku,cartProduct,cartTotals,hasWax};
+}
+
+
+const ARTICLES=[
+ {id:"egg",title:"Форма яйца",kind:"Эссе",read:"1 минута",img:"egg-pair",
+  lead:"В начале не было ничего. Потом возникло яйцо. Прототип дома для всей реальности.",
+  body:["В начале не было ничего. Потом возникло яйцо. Прототип дома для всей реальности.",
+  "Ни выступов, ни углов, ни желания куда-то катиться.",
+  "Один конец туп и полон покоя. Другой чуть заострен — намек на направление, которое никогда не будет взято.",
+  "Яйцо статично и полно жизни. Оно ничего не делает. Просто есть. Но с таким упорством, что внутри начинает копиться время, тепло и плоть.",
+  "Миссия этой формы — ждать события. Все нужное уже внутри."]},
+ {id:"forma",title:"Форма свечи",kind:"Эссе",read:"4 минуты",img:"taper-single",
+  lead:"Почему простая столовая свеча — архетип, и что получится, если соединить промышленную форму с теплыми материалами.",
+  body:["Свеча — вещь удивительной ясности. Ее пламени всегда достаточно, чтобы смягчить напряжение тьмы и очертить границы безопасности.",
+  "Устройство свечи, как и функция, просто и совершенно, поэтому лаконичная форма кажется не выбором, а естественным воплощением и прямым продолжением самой ее сути.",
+  "К середине XIX века открытие стеарина и парафина сделало свечу доступной и массовой, а изобретение литьевой машины закрепило в качестве стандарта продолговатую цилиндрическую форму — ту самую, что сегодня называют столовой.",
+  "Именно эта форма, ставшая своего рода архетипом, была главной в быту вплоть до начала современного свечного бума, сменившего контекст, мотивации и формы. Масштабы индустрии сегодня поражают, но во всем предложенном декоративном изобилии сложно найти хорошую свечу, если помнишь о ее изначальном принципе: пламя — цель, а конструкция — средство.",
+  "Соединив лучшее от двух эпох, точную промышленную форму с теплыми, доиндустриальными материалами, я получила свечу, которую искала, — простую, живую и статичную, будто сошедшую с хрестоматийных полотен Герхарда Рихтера.",
+  "Благодаря чистому составу, она не коптит, не пахнет, не искажает вкус вина и еды, потому идеальна для сервировки. Она красиво плавится, долго горит, хотя и позволяет себе всплакнуть: это нежный и неизбежный след немашинного вливания воска в формы.",
+  "Так из ностальгии по миру зримых связей, в котором путь от материала к функции можно было проследить и повторить, родилась осуществленная возможность хоть иногда жить с этой ясностью сегодня. Ее воплощение — простая столовая свеча, в форме которой заключено чистое обещание пламени."]},
+ {id:"zazhech",title:"Зажечь свечу сегодня",kind:"Слово автора",read:"1 минута",img:"flames",
+  lead:"Что для вас значит зажечь свечу сегодня? Небольшое исследование истории быта.",
+  body:["Этот проект стал моим исследованием истории быта, воплощенным в осязаемой форме. Свеча служит точкой встречи стихии огня с нашей глубинной потребностью в теплом, живом свете. Каждая — приглашение разделить размышление о простом жесте: что для вас значит зажечь свечу сегодня? Ваш интерес и отклик станут ценным продолжением этого исследования.",
+  "Оно родилось из ностальгии по миру зримых связей — где путь от материала к функции можно было проследить и повторить собственными руками — и дало возможность хоть иногда жить с этой ясностью сегодня. Ее воплощение — все та же простая столовая свеча. В ее форме заключено чистое обещание пламени, столь необходимое человеку.",
+  "Свечи «Потемки» — визуальный жест, но прежде всего — повседневная вещь. Они несут свет и то неуловимое чувство, что успокаивает ум и согревает изнутри. Они плавятся красиво, горят долго и, кажется, дышат вместе с воздухом вокруг."]},
+ {id:"care",title:"Как ухаживать за свечой",kind:"Гид",read:"2 минуты",img:"pillar",
+  lead:"Пять простых правил, чтобы свеча горела ровно и долго.",
+  body:["По необходимости подрезайте фитиль до 5 мм.",
+  "Ставьте свечу вдали от сквозняков, штор и полок над ней. Сквозняк заставляет пламя метаться, и воск плавится неровно.",
+  "Аромасвечу в первый раз оставьте гореть, пока расплавленный слой не дойдет до краев банки. Иначе образуется «колодец», и свеча будет прогорать только в центре.",
+  "Гасите свечу колпачком или окунув фитиль в расплавленный воск и сразу выпрямив его. Так не будет дыма.",
+  "Никогда не оставляйте горящую свечу без присмотра."]}
+];
+
+const $=s=>document.querySelector(s);
+const rub=n=>n.toLocaleString("ru-RU")+" ₽";
+const delivery=`Курьером в пределах МКАД — ${rub(SHIP)}. При заказе от ${rub(FREE)} доставка бесплатная.`;
+const schedule="Доставим за 1–3 дня с момента оплаты. Накануне курьер согласует с вами адрес и время.";
+$(".announcement").textContent="Бесплатная доставка в пределах МКАД от "+rub(FREE);
+let cart={};
+try{
+  const saved=JSON.parse(localStorage.getItem("potemki-catalog-cart")||"{}");
+  for(const [key,qty] of Object.entries(saved)){
+    const p=byId(key);
+    if(!p||!Number.isSafeInteger(qty)||qty<1)continue;
+    const id=sku(cartProduct(key));
+    if(id&&(key===id||key===p.id&&hasWax(p)))cart[id]=(cart[id]||0)+qty;
+  }
+}catch(e){}
+const save=()=>{try{localStorage.setItem("potemki-catalog-cart",JSON.stringify(cart))}catch(e){}};
+function unitPrice(p){
+  return rub(p.price)+(p.type==="table"?'<span class="unit"> за 1 шт.</span>':"");
+}
+const itemPrice=(p,q)=>rub(p.price*q);
+function plural(n,f){const a=n%10,b=n%100;return f[(a===1&&b!==11)?0:(a>=2&&a<=4&&(b<10||b>=20))?1:2]}
+
+function photo(p,key,alt,focus,lazy=false){
+  const img=`<img data-photo="${key}" src="${IMG[key]}" alt="${alt}" ${lazy?'loading="lazy"':""}>`;
+  if(key.startsWith("pillar-")||key==="dinner-tall"||key==="dinner")return `<span class="studio-photo">${img}</span>`;
+  return focus&&p.eggSize?`<span class="egg-focus ${p.id}">${img}</span>`:img;
+}
+function media(p,key=p.img){
+  return photo(p,key,p.name,true,true);
+}
+function gallery(p){
+  const images=[p.img,...(p.photos||[])];
+  return `<div class="pdp__media">
+    <div class="frames" tabindex="0" aria-label="Фотографии товара">${images.map((key,i)=>photo(p,key,p.eggSize&&i?"Маленькое яйцо слева, большое справа":p.name+", фото "+(i+1),!i)).join("")}</div>
+    ${images.length>1?`<nav class="thumbs" aria-label="Выбор фотографии">${images.map((key,i)=>`<button class="bare" data-frame="${i}" aria-label="Фото ${i+1}" aria-pressed="${!i}">${photo(p,key,"",!i)}</button>`).join("")}</nav>`:""}
+  </div>`;
+}
+document.addEventListener("scroll",e=>{
+  if(!e.target.classList?.contains("frames"))return;
+  const i=Math.round(e.target.scrollLeft/e.target.clientWidth);
+  document.querySelectorAll("[data-frame]").forEach((b,n)=>b.setAttribute("aria-pressed",i===n));
+},true);
+const label=(t,more)=>`<div class="label">${t}${more?`<button class="bare tl ul more" ${more}><span class="hide-sm">Смотреть все</span><span class="show-sm">Все</span></button>`:''}</div>`;
+const serial=p=>String(P.indexOf(p)+1).padStart(2,"0");
+const dot=k=>`<i class="mark" data-kind="${k}" aria-hidden="true"></i>`;
+const legend=()=>`<nav aria-label="Типы свечей" class="key">${Object.entries(TYPES).map(([k,v])=>`<button class="bare" data-go="catalog" data-type="${k}" ${view==="catalog"&&F.type===k?'aria-current="true"':""}>${dot(k)}${v}</button>`).join("")}</nav>`;
+const register=(letter,title)=>`<aside class="register"><div class="letterform" aria-hidden="true">${letter}</div><div class="register-name">${title}</div>${legend()}<button class="bare to-all link-out" data-go="catalog">Весь каталог</button></aside>`;
+function record(p){
+  const rows=[["Воск",p.origin?`Соевый <small class="muted" title="${p.country}" aria-label="${p.country}">${p.origin}</small>`:"Пчелиный"]];
+  if(!p.origin&&p.type!=="thin")rows.push(["Фитиль","Хлопковый"]);
+  if(p.type==="pillar")rows.push(["Диаметр","5 см"]);
+  if(p.height)rows.push(["Высота",p.height+" см"]);
+  if(p.id==="pillar-set")rows.push(["Высоты","7,5 / 10 / 12 / 15 см"]);
+  if(p.weight)rows.push([p.id==="pillar-set"?"Вес свечей":"Вес",p.weight+" г"]);
+  if(p.burn)rows.push(["Горение",p.burn]);
+  if(p.notes)rows.push(...p.notes);
+  if(p.id==="eggs")rows.push(["В наборе","6 шт."],["Упаковка","Картон"]);
+  if(p.type==="table"||p.id==="p512")rows.push(["Отделка","Золотая поталь"]);
+  return `<dl class="record">${rows.map(([field,val])=>`<dt>${field}</dt><dd>${val}</dd>`).join("")}</dl>`;
+}
+function pcell(p){
+  const variant=p.variant||"";
+  const target=`data-go="product" data-id="${p.id}" data-variant="${variant}"`;
+  const name=p.type==="aroma"?p.label:p.name;
+  return `<article class="product">
+    <button class="bare item" ${target}>
+      <span class="entry-name">${name}</span>
+      <span class="entry-line"><span class="number">№ ${serial(byId(p.id))}</span><span>${dot(p.type)}${TYPES[p.type]}</span></span>
+      <span class="photo">${media(p)}</span>
+    </button>
+    ${p.availability?`<span class="availability">${p.availability}</span>`:p.type==="thin"
+      ?`<button class="bare inquire pack-link link-out" ${target}>от ${rub(product(p).price)} · Выбрать</button>`
+      :`<div class="price-line"><span>${unitPrice(p)}</span><button class="bare quick" data-add="${p.id}" data-variant="${variant}" aria-label="В корзину — ${name}">В корзину ＋</button></div>`}
+  </article>`;
+}
+const listings=items=>items.flatMap(p=>p.type==="aroma"?Object.keys(p.variants).map(key=>product(p,key)):[p]);
+const V={};
+V.search=()=>`<section class="lookup">
+  <input type="search" id="query" placeholder="Поиск по магазину" aria-label="Поиск по магазину">
+  <div id="results" class="products">${listings(P).map(pcell).join("")}</div></section>`;
+document.addEventListener("input",e=>{
+  if(e.target.id!=="query")return;
+  const normalize=t=>t.toLowerCase().replaceAll("\u0451","е").replaceAll(" "," ");
+  const words=normalize(e.target.value).replace(/(\d)\.(\d)/g,"$1,$2").trim().split(/\s+/);
+  const found=listings(P).filter(p=>{
+    const text=normalize([p.name,TYPES[p.type],COLS[p.col],p.type==="pillar"?"столбик":"",p.origin?"соевый воск":"пчелиный воск","хлопковый фитиль",p.height,p.size,p.country,p.notes?.flat().join(" "),p.type==="thin"?"12 24 36 шт.":""].join(" "));
+    return words.every(w=>text.includes(w));
+  });
+  $("#results").innerHTML=found.map(pcell).join("")||"<p>Ничего не найдено</p>";
+});
+const richterAlt={
+  4206:"Белый футляр с красным шнуром и материалы для упаковки",
+  4208:"Открытый тубус с тонкими свечами и крышкой на красном стекле",
+  4209:"Свеча до зажигания рядом с тубусом",
+  4211:"Горящая свеча в керамической крышке рядом с тубусом",
+  4212:"Погашенная свеча в крышке-подсвечнике",
+  4215:"Керамический барельеф Черта внутри крышки",
+  4216:"Золотая поталь на концах фитилей и барельеф Черта",
+  4218:"Ленты, бубенчики и эскизы упаковки",
+  instruction:"Вкладыш «Черт, взятый с потолка» с голубым кругом и инструкцией"
+};
+function richterPhoto(key,first=false){
+  return `<img class="richter-photo" src="${IMG["richter-"+key]}" alt="${richterAlt[key]}" width="${key==="instruction"?1865:1500}" height="${key==="instruction"?2091:2000}" ${first?'fetchpriority="high"':'loading="lazy"'}>`;
+}
+V.home=()=>`
+<p class="studio-notice">Сейчас можно посмотреть свечи и собрать корзину. <button class="bare tl link-out" data-go="catalog">Перейти в каталог</button></p>
+<section class="spread opening">
+  ${register("С","Свечи")}
+  <div class="opening-main">
+    <h1><button class="bare tl" data-go="richter">Потемки × Рихтер</button></h1>
+    <button class="bare richter-link" data-go="richter">${richterPhoto(4211,true)}</button>
+  </div>
+  <div class="opening-side">
+    <div>
+      <h2>«Черт, взятый с потолка»</h2>
+      <p>Тонкие свечи в керамическом футляре. Тираж — 15 штук.</p>
+      <button class="bare tl link-out" data-go="richter">О коллаборации</button>
+    </div>
+    <button class="bare richter-link" data-go="richter">${richterPhoto(4216)}</button>
+  </div>
+</section>
+<section class="selection">
+  <div class="sectionhead"><h2>Простые свечи</h2><button class="bare link-out" data-go="catalog">Весь каталог</button></div>
+  <div class="products">${["t20","pillar-set","jar"].map(byId).map(p=>`<article class="product">
+    <button class="bare item" data-go="catalog" data-type="${p.type}">
+      <span class="entry-name link-out">${dot(p.type)}${TYPES[p.type]}</span>
+      <span class="photo">${media(p)}</span>
+    </button></article>`).join("")}</div>
+</section>
+<div class="spread readings">
+  <section class="essay">
+    <h2>Форма свечи</h2>
+    <div class="cover"><img data-photo="flames" src="${IMG.flames}" alt="Две горящие столовые свечи" loading="lazy"></div>
+    <div class="excerpt"><p>${ARTICLES.find(a=>a.id==="forma").body[0]}</p>
+    <details><summary><span>Читать дальше</span><span>Свернуть</span></summary><div>${ARTICLES.find(a=>a.id==="forma").body.slice(1).map(t=>`<p>${t}</p>`).join("")}</div></details></div>
+  </section>
+  <section class="story">
+    <h2>Форма яйца</h2>
+    <button class="bare egg-plate" data-go="product" data-id="egg"><img data-photo="egg-pair" src="${IMG['egg-pair']}" alt="Яйцо маленькое и яйцо большое"></button>
+    <p>${ARTICLES.find(a=>a.id==="egg").lead}</p>
+    <button class="bare essay-link link-out" data-go="article" data-id="egg">Читать эссе</button>
+    <button class="bare related link-out" data-go="catalog" data-type="shape">Свечи-яйца</button>
+  </section>
+</div>
+`;
+const GAL=[["white-set","Набор из шести свечей-яиц"],["egg-pair","Яйцо маленькое и яйцо большое"],["rose","Свеча «Роза»"],["pink-real","Тонкие свечи"],["taper-single","Столовая свеча 20 см"],["flames","Зажженные столовые свечи"],["dinner-tall","Столовая свеча 25 см"],["pillar-set","Набор из четырех столбиков"],["jar","Аромасвеча в банке"]];
+function museum(){
+  const note=ARTICLES.find(a=>a.id==="zazhech");
+  return `<section class="mus" aria-label="О заводе">
+
+  <h1 class="mus__lead">«Потемки» — маленький свечной завод</h1>
+  <div class="bleed line-t"></div>
+  <div class="mus__body">${note.body.map(t=>`<p>${t}</p>`).join("")}</div>
+  <p class="author-sign">Зарина Мостиева · <a class="mail link-out" href="mailto:researchzarina@gmail.com">Написать автору</a></p>
+  <div class="gal bleed">${GAL.map(([k,c],i)=>`<figure><img data-photo="${k}" src="${IMG[k]}" alt="${c}" loading="lazy"><figcaption><span>${i+1}/${GAL.length}</span><span>${c}</span></figcaption></figure>`).join("")}</div>
+  <button class="bare collaboration" data-go="richter"><span>Коллаборации</span><span class="link-out">Потемки × Рихтер</span></button>
+</section>`;
+}
+
+/* ───────── каталог ───────── */
+let F={col:"all",type:"all"};
+V.catalog=()=>{
+  const title=TYPES[F.type]||COLS[F.col]||"Все свечи";
+  const list=P.filter(p=>F.type!=="all"?p.type===F.type:F.col==="all"||p.col===F.col);
+  return `<div class="inventory">
+    ${register("К","Каталог")}
+    <div class="listings">
+      <h1 class="display">${title}</h1>
+      <div class="products">${listings(list).map(pcell).join("")}</div>
+    </div></div>`;
+};
+
+/* ───────── товар ───────── */
+let cur={};
+function variantPicker(p){
+  if(!p.variants)return "";
+  const title=p.type==="thin"?"В наборе":"Аромат";
+  return `<div class="wax variants"><span class="wax__label">${title}</span>
+    <div class="chips" role="group" aria-label="${title}">${Object.entries(p.variants).map(([key,opt])=>`<button class="chip" data-option="${key}" aria-pressed="${key===p.variant}">${opt.label}</button>`).join("")}</div></div>`;
+}
+V.product=()=>{
+  const p=product(byId(cur.id)||P[0],cur.variant);
+
+  return `
+  <div class="crumbs page"><button class="bare tl" data-go="home">Главная</button>/<button class="bare tl" data-go="catalog" data-type="${p.type}">${TYPES[p.type]}</button></div>
+  <div class="pdp">
+    ${gallery(p)}
+    <div class="pdp__info">
+      <div class="entry-line"><span class="number">№ ${serial(p)}</span><span>${dot(p.type)}${TYPES[p.type]}</span></div>
+      <h1 class="pdp__title">${p.type==="thin"?"Тонкие свечи":p.name}</h1>
+      ${p.price?`<div class="pdp__price" aria-live="polite">${unitPrice(p)}</div>`:""}
+      ${p.type==="table"?`<div class="wax"><span class="wax__label">Высота, см</span>
+        <div class="chips" role="group" aria-label="Высота столовой свечи">${P.filter(x=>x.type==="table").map(x=>`<button class="chip" data-go="product" data-id="${x.id}" aria-pressed="${x===p}">${x.id.slice(1)}</button>`).join("")}</div></div>`:""}
+      ${p.type==="pillar"?`<div class="wax sizes"><span class="wax__label">Высота, см</span>
+        <div class="chips" role="group" aria-label="Высота или набор">${P.filter(x=>x.type==="pillar").map(x=>`<button class="chip" data-go="product" data-id="${x.id}" aria-pressed="${x===p}">${x.height||"Набор из 4"}</button>`).join("")}</div></div>`:""}
+      ${variantPicker(p)}
+      ${hasWax(p)?`<div class="wax wax-choice"><span class="wax__label">Воск</span>
+        <div class="chips" role="group" aria-label="Выбор воска">
+          <button class="chip" data-wax="bee" aria-pressed="true">Пчелиный</button>
+          <button class="chip" data-wax="olive" aria-pressed="false" disabled>Оливковый <small>пока нет</small></button>
+        </div></div>`:""}
+      ${p.availability?`<p class="stock-note">Пока недоступен. ${p.availability}.</p>`:
+        `<div class="buy"><div class="qty"><button data-q="-1" aria-label="Меньше">−</button><span id="pq" aria-live="polite">1</span><button data-q="1" aria-label="Больше">+</button></div>
+          <button class="pill pill--hot" data-addq="${p.id}">В корзину</button></div>`}
+      <div class="specifications">
+        <details ${p.type==="aroma"||p.type==="shape"||p.type==="thin"?"open":""}><summary>${p.type==="aroma"?"Об аромате":p.id==="pillar-set"||p.id==="eggs"||p.type==="thin"?"О наборе":"О свече"}</summary><div>
+          ${record(p)}
+          ${p.lead?`<p>${p.lead}</p>`:""}
+        </div></details>
+        <details><summary>Уход</summary><div>По необходимости подрезайте фитиль до 5 мм. Держите свечу вдали от сквозняков и не оставляйте горящей без присмотра. <button class="bare tl ul" data-go="care">Подробнее</button></div></details>
+        <details><summary>Доставка и оплата</summary><div>${delivery} ${schedule} <button class="bare tl ul" data-go="delivery">Подробнее</button></div></details>
+      </div>
+    </div>
+  </div>
+  <button class="bare tl back-catalog link-back" data-go="catalog">Весь каталог</button>`;
+};
+
+/* ───────── журнал и страницы ───────── */
+
+V.journal=()=>`<div class="page"><div class="crumbs"><button class="bare tl" data-go="home">Главная</button>/<span>В огне</span></div>
+  <h1 class="display">В огне</h1><p class="prose-sm muted" style="margin-block:14px 28px">Эссе и уход за свечами.</p></div>
+  <div class="rows bleed wrap line-t">${ARTICLES.filter(a=>a.id!=="zazhech").map(a=>`<button class="bare row" data-go="article" data-id="${a.id}">
+    <img class="row__img" data-photo="${a.img}" src="${IMG[a.img]}" alt=""><span class="row__title"><span class="tl">${a.title}</span></span><span class="muted">${a.kind} · ${a.read}</span></button>`).join("")}</div><div style="height:72px"></div>`;
+
+V.article=()=>{const a=ARTICLES.find(x=>x.id===cur.id)||ARTICLES[0];
+  return `<div class="crumbs page"><button class="bare tl" data-go="home">Главная</button>/<button class="bare tl" data-go="journal">В огне</button>/<span>${a.title}</span></div>
+  <article class="article">
+    <img class="article__img" data-photo="${a.img}" src="${IMG[a.img]}" alt="">
+    <h1 class="display serif">${a.title}</h1>
+    <span class="muted">${a.kind} · ${a.read}</span>
+    <div class="prose">${a.body.map(t=>`<p>${t}</p>`).join("")}</div>
+    ${a.id==="egg"?`<button class="bare essay-set" data-go="product" data-id="eggs"><img data-photo="white-set" src="${IMG['white-set']}" alt="Шесть свечей в лотке"><span class="link-out">Смотреть набор</span></button>`:""}
+    ${a.id==="zazhech"?'<a class="mail" href="mailto:researchzarina@gmail.com">researchzarina@gmail.com</a>':""}
+    <button class="pill" data-go="journal">Все статьи</button>
+  </article>
+  <button class="bare tl back-catalog link-out" data-go="catalog">В каталог</button>`};
+V.care=()=>{cur.id="care";return V.article()};
+
+V.about=()=>`<div class="crumbs page"><button class="bare tl" data-go="home">Главная</button>/<span>О заводе</span></div>${museum()}`;
+
+const docPage=(title,body)=>`<div class="page"><div class="crumbs"><button class="bare tl" data-go="home">Главная</button>/<span>${title}</span></div>
+  <div class="doc"><h1 class="display">${title}</h1>${body}</div></div>`;
+function plate(key,first=false){
+  return `<button class="bare plate" data-plate="${key}" aria-label="Увеличить. ${richterAlt[key]}">${richterPhoto(key,first)}</button>`;
+}
+V.richter=()=>`<article class="richter">
+  <div class="crumbs"><button class="bare tl" data-go="home">Главная</button> / Коллаборации</div>
+  <h1 class="display">Потемки × Рихтер</h1>
+  <div class="richter-pair">
+    ${plate(4208,true)}
+    <div class="richter-text">
+      <h2>«Черт, взятый с потолка»</h2>
+  <p>В отеле Richter семь номеров, и у каждого из них свой символ: лев, леопард, тигр, гиена, перепел, цапля и черт. Все они взяты с потолочной росписи 1874 года, сохранившейся в одной из комнат особняка. Из всех этих существ черт отвечает за все непредсказуемое и хаотичное.</p>
+  <p>В архаических культурах Новый год воспринимался как момент, когда мир возвращается к своим истокам, к состоянию первоначального хаоса, чтобы быть сотворенным заново. Привычный нам сегодня новогодний переполох — эхо того древнего ритуального хаоса. Бороться с ним бессмысленно: его стоит принять как неотъемлемую часть порядка.</p>
+  <p>Керамический тубус из темной глины покрыт светлой глазурью и украшен барельефом. Внутри — тонкие свечи ручной работы из пчелиного воска с фитилями, чуть тронутыми золотой поталью. Керамическая крышка тубуса служит подсвечником.</p>
+  <p>Тираж — 15 штук. Цена — ${rub(15000)}.<br>Доступно эксклюзивно на зимней витрине Рихтера.</p>
+    </div>
+  </div>
+  <div class="richter-sequence">${[4209,4211,4212].map(k=>plate(k)).join("")}</div>
+  <figure class="quotation"><blockquote>«Черт — это непредсказуемость. Перед Новым годом он повсюду: путает планы, готовит сюрпризы, сбивает расписание — устраивает переполох. Так было всегда: в архаических культурах Новый год означал возвращение мира в запланированный хаос, где отживший порядок умирает, чтобы обновиться и родиться заново»</blockquote><figcaption>Зарина Мостиева</figcaption></figure>
+  <div class="richter-pair">${plate(4215)}${plate(4216)}</div>
+  <div class="richter-pair packaging">
+    ${plate(4206)}
+    <div>${plate(4218)}</div>
+  </div>
+  <div class="richter-pair insert">
+    <div class="richter-text"><h2>Инструкция</h2>
+      <p>«Этот набор — рабочий инструмент принятия и укрощения предновогоднего хаоса».</p>
+      <button class="bare tl link-out" data-plate="instruction">Увеличить вкладыш</button>
+    </div>
+    ${plate("instruction")}
+  </div>
+  <div class="author-note"><h2>О заводе</h2><div>
+  <p>«Потемки» — маленький свечной завод Зарины Мостиевой. Проект начался с исследования истории быта в свете пламени и простой столовой свечи.</p>
+    <button class="bare tl link-out" data-go="catalog">Смотреть свечи</button>
+  </div></div>
+  <div class="richter-credit"><small>Фотографии © Рихтер</small><address>Рихтер, Москва, ул. Пятницкая, 42</address></div>
+</article>`;
+V.offer=()=>docPage("Условия покупки",`<p>Оформление и оплата заказов пока недоступны.</p>
+<p>Цены указаны в рублях. В карточках свечей можно выбрать размер и количество. Корзина показывает стоимость товаров и доставки.</p>
+<p>После открытия магазина оплатить заказ можно будет на сайте через ЮKassa.</p>
+<p>Доставка курьером в пределах МКАД стоит 650 ₽. При заказе от 7 000 ₽ доставка бесплатная. ${schedule}</p>
+<p>По вопросам о свечах, доставке и возврате пишите на <a class="mail" href="mailto:researchzarina@gmail.com">researchzarina@gmail.com</a>.</p>
+<a class="bare tl" href="seller.html">Контакты и реквизиты</a>`);
+V.privacy=()=>docPage("Данные при просмотре каталога",`<p>Корзина сохраняется в вашем браузере. На сайте пока нельзя ввести адрес доставки или платежные данные.</p><p>Если вы решите написать нам, письмо отправится через вашу почтовую программу.</p>`);
+V.special=()=>docPage("Спецзаказы и оптовые закупки",`
+  <h2 class="h3">Материалы и производство</h2>
+  <p>Простая столовая свеча дала старт производству «Потемки». Она остается главной и сегодня. Но линейка растет. В основе — исследование огня: прямого и переносного, видимого и того, что зажигается внутри. Каждый новый продукт — разделенное переживание, отклик на нечто важное.</p>
+  <p>«Потемки» посвящены ручному созданию свечей наилучшего качества. Натуральные, тугоплавкие, чистые и безопасные материалы. Неожиданные в своей простоте и насыщенные фактурой решения, реализованные в традиционных техниках.</p>
+  <p>${ARTICLES.find(a=>a.id==="zazhech").body[2]}</p>
+  <h2 class="h3">Для партнеров</h2>
+  <p>Если ваше представление о совершенстве близко к нашему, «Потемки» открыты для сотрудничества.</p>
+  <p>«Потемки». Москва<br><a class="mail" href="mailto:researchzarina@gmail.com">researchzarina@gmail.com</a></p>
+  <div class="partner-actions"><button class="pill pill--hot" data-copy>Скопировать почту</button><button class="pill" data-go="feedback">Написать через форму</button></div>`);
+V.feedback=()=>docPage("Обратная связь",`<p>Вопрос о заказе, отзыв о свече или идея для коллаборации: напишите нам.</p>
+  <form class="fb" id="fbForm" novalidate>
+    <input class="input" id="fb-name" name="name" placeholder="Ваше имя" aria-label="Ваше имя" autocomplete="name">
+    <input class="input" id="fb-mail" name="email" type="email" placeholder="Почта для ответа" aria-label="Почта для ответа" autocomplete="email" required>
+    <textarea id="fb-text" name="text" placeholder="Сообщение" aria-label="Сообщение" required></textarea>
+    <p class="err" id="fbErr" hidden></p>
+    <button class="pill pill--hot" type="submit" style="justify-self:start;height:46px;padding:0 26px 2px">Отправить</button>
+  </form>
+  <p class="muted small">Кнопка откроет вашу почтовую программу с готовым письмом. Можно написать и напрямую: <span style="user-select:all">researchzarina@gmail.com</span></p>`);
+
+V.delivery=()=>`<div class="page"><div class="crumbs"><button class="bare tl" data-go="home">Главная</button>/<span>Доставка и оплата</span></div><h1 class="display" style="margin-bottom:28px">Доставка и оплата</h1></div>
+  <div class="cells cells--3 bleed" style="margin-bottom:24px">
+    <div class="cell" style="padding-bottom:40px"><span class="cell__title">Курьерская доставка</span><span class="cell__meta">${delivery}</span></div>
+    <div class="cell" style="padding-bottom:40px"><span class="cell__title">Оплата</span><span class="cell__meta">Оформление и оплата заказов пока недоступны.</span></div>
+    <div class="cell" style="padding-bottom:40px"><span class="cell__title">День доставки</span><span class="cell__meta">${schedule}</span></div>
+  </div><p class="muted small" style="padding-bottom:72px">По вопросам заказа пишите на <a class="mail" href="mailto:researchzarina@gmail.com">researchzarina@gmail.com</a>.</p>`;
+
+V.contacts=()=>`<div class="page" style="display:grid;gap:22px;padding-bottom:72px"><div class="crumbs"><button class="bare tl" data-go="home">Главная</button>/<span>Контакты</span></div>
+  <h1 class="display">Контакты и реквизиты</h1><p>Самозанятый продавец · Москва</p><p class="muted"><a class="mail" href="seller.html">Реквизиты продавца</a></p>
+  <p class="h2 serif" style="user-select:all;word-break:break-all">researchzarina@gmail.com</p>
+  <p class="prose-sm muted">Пишите по заказам, оптовым закупкам и коллаборациям.</p><button class="pill pill--hot" style="justify-self:start" data-copy>Скопировать почту</button></div>`;
+
+const totals=()=>cartTotals(cart);
+const previewOnly=true, pending=null;
+function leavePayment(){}
+function restoreDraft(){}
+V.payment=V.checkout=()=>docPage("Оформление заказов пока недоступно",`<p>Можно посмотреть каталог и посчитать стоимость свечей в корзине.</p><button class="pill" data-go="catalog">В каталог</button>`);
+function cartLines(ctrl=true){
+  const items=Object.entries(cart).filter(([id])=>byId(id));
+  if(!items.length) return `<div class="empty"><p class="h3 serif">В корзине пока пусто</p><button class="pill" data-go="catalog">В каталог</button></div>`;
+  return items.map(([id,q])=>{const p=cartProduct(id);return `<div class="ln">${media(p)}
+    <div><div class="ln__name">${p.name}</div>${hasWax(p)?`<div class="muted small">Пчелиный воск</div>`:""}
+    ${ctrl?`<div class="qty"><button data-cq="${id}" data-d="-1" aria-label="Меньше">−</button><span>${q}</span><button data-cq="${id}" data-d="1" aria-label="Больше">+</button></div><br><button class="bare tl rm" data-rm="${id}">Удалить</button>`:`<div class="muted small">${q} ${p.type==="thin"||p.id==="pillar-set"?"наб.":"шт."}</div>`}</div>
+    <span class="price">${itemPrice(p,q)}</span></div>`}).join("");
+}
+function sumBlock(cta=true){
+  const t=totals();
+  if(!t.sub)return "";
+  const left=FREE-t.sub;
+  return `<div class="sum">
+   ${left>0?`<span class="small muted">До бесплатной доставки в пределах МКАД ${rub(left)}</span><div class="progress"><i style="width:${Math.min(100,t.sub/FREE*100)}%"></i></div>`:`<span class="small" style="color:var(--ok)">Бесплатная доставка в пределах МКАД</span>`}
+   <div><span class="muted">Товары</span><span>${rub(t.sub)}</span></div>
+   <div><span class="muted">${t.ship?"Доставка в пределах МКАД":"Доставка в пределах МКАД"}</span><span>${t.ship?rub(t.ship):"0 ₽"}</span></div>
+   <div class="total"><span>Итого</span><span>${rub(t.total)}</span></div>
+   ${cta?`<p class="muted">Оформление и оплата заказов пока недоступны.</p>`:""}</div>`;
+}
+function renderCart(){
+  $("#cartCount").textContent=Object.values(cart).reduce((a,b)=>a+b,0)||"";
+  if(view==="checkout"){$("#app").innerHTML=V.checkout();restoreDraft()}
+  $("#cartList").innerHTML=cartLines(); $("#cartSum").innerHTML=sumBlock();
+}
+function add(id,q=1,variant){
+  const p=product(byId(id),variant);
+  const k=sku(p);
+  if(!k||!Number.isSafeInteger(q)||q<1)return;
+  cart[k]=(cart[k]||0)+q;
+  save();renderCart();toast(p.name+" — в корзине");
+}
+let tt;function toast(t){const e=$("#toast");e.textContent=t;e.classList.add("on");clearTimeout(tt);tt=setTimeout(()=>e.classList.remove("on"),1800)}
+function openCart(on){const d=$("#drawer"),s=$("#scrim");
+  if(on){d.hidden=s.hidden=false;requestAnimationFrame(()=>{d.classList.add("on");s.classList.add("on")})}
+  else if(!d.hidden){d.classList.remove("on");s.classList.remove("on");setTimeout(()=>{d.hidden=s.hidden=true},300)}}
+
+function heatLogo(el){
+  if(el.dataset.heat)return; el.dataset.heat=1;
+  const css=()=>getComputedStyle(document.documentElement);
+  let anim;
+  el.addEventListener("mouseenter",()=>{const c=css();const from=getComputedStyle(el).color;anim&&anim.cancel();
+    anim=el.animate([{color:from},{color:c.getPropertyValue("--orange").trim()},{color:c.getPropertyValue("--red").trim()}],{duration:900,easing:"ease-in-out",fill:"forwards"})});
+  el.addEventListener("mouseleave",()=>{const c=css();const from=getComputedStyle(el).color;anim&&anim.cancel();
+    anim=el.animate([{color:from},{color:c.getPropertyValue("--orange").trim()},{color:c.getPropertyValue("--fg").trim()}],{duration:900,easing:"ease-in-out",fill:"forwards"});
+    anim.onfinish=()=>{anim.cancel();anim=null}});
+}
+
+/* ───────── навигация ───────── */
+let view="home";
+function hashFor(v,data={}){
+  if(v==="home")return "#/";
+  if(v==="catalog"){let h="#/catalog";const c=data.col||F.col,ty=data.type||F.type;if(c&&c!=="all")h+="/col/"+c;if(ty&&ty!=="all")h+="/type/"+ty;return h}
+  if(v==="product"&&cur.variant)return "#/product/"+cur.id+"/"+cur.variant;
+  if((v==="product"||v==="article")&&(data.id||cur.id))return "#/"+v+"/"+(data.id||cur.id);
+  return "#/"+v;
+}
+function parseHash(){
+  const parts=(location.hash||"").replace(/^#\/?/,"").split("/").filter(Boolean);
+  let v=parts[0]||"home";if(!Object.hasOwn(V,v))v="home";
+  const data={};
+  if(v==="catalog"){for(let i=1;i<parts.length;i+=2)if(["col","type"].includes(parts[i]))data[parts[i]]=parts[i+1]}
+  if(v==="product"||v==="article"){data.id=parts[1]==="pink"?"thin":parts[1];if(v==="product"&&!P.some(p=>p.id===data.id))return {v:"catalog",data:{}};if(v==="article"&&!ARTICLES.some(a=>a.id===data.id))return {v:"journal",data:{}}}
+  if(v==="product")data.variant=parts[2];
+  return {v,data};
+}
+function go(v,data={},push=true){
+  if(!previewOnly&&["privacy","offer"].includes(v)){location.assign("/"+v);return}
+  leavePayment();
+  clearTimeout(tt);$("#toast").classList.remove("on");
+  if($("#viewer").open)$("#viewer").close();
+  if(v==="catalog")F={col:Object.hasOwn(COLS,data.col)?data.col:"all",type:Object.hasOwn(TYPES,data.type)?data.type:"all"};
+  if(data.id)cur.id=data.id;
+  if(v==="product")cur.variant=product(byId(cur.id),data.variant).variant;
+  view=v; $("#app").innerHTML=V[v](); $("#menu").hidden=true; openCart(false);
+  window.scrollTo({top:0,behavior:"instant"});
+  document.querySelectorAll(".logo").forEach(heatLogo);
+  if(v==="checkout")restoreDraft();
+  if(v==="payment"&&pending){$("#checkPayment").onclick=()=>checkPayment(0);$("#resumePayment").onclick=resumePayment;checkPayment(0)}
+  if(v==="search")$("#query").focus();
+  if(push){const h=hashFor(v,data);try{if(location.hash!==h)history.pushState({v},"",h)}catch(e){}}
+}
+window.addEventListener("popstate",()=>{const r=parseHash();go(r.v,r.data,false)});
+document.addEventListener("click",e=>{
+  const t=e.target.closest("button,[data-go]"); if(!t)return;
+  if(t.dataset.plate){
+    const viewer=$("#viewer");
+    viewer.querySelector("div").innerHTML=richterPhoto(t.dataset.plate,true);
+    viewer.showModal();
+    viewer.scrollTo(0,0);
+    return;
+  }
+  if(t.dataset.go){e.preventDefault();go(t.dataset.go,{...t.dataset});return}
+  if(t.dataset.option){
+    const offset=t.getBoundingClientRect().top;
+    const q=$("#pq").textContent;
+    cur.variant=t.dataset.option;
+    $("#app").innerHTML=V.product();
+    $("#pq").textContent=q;
+    const chosen=$('[data-option][aria-pressed="true"]');
+    chosen.focus({preventScroll:true});
+    window.scrollBy({top:chosen.getBoundingClientRect().top-offset,behavior:"instant"});
+    history.replaceState({v:"product"},"",hashFor("product"));
+    return;
+  }
+  if(t.dataset.frame!==undefined){
+    const frames=$(".frames");
+    frames.scrollTo({left:frames.clientWidth*Number(t.dataset.frame),behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"instant":"smooth"});
+    return;
+  }
+  if(t.dataset.add){add(t.dataset.add,1,t.dataset.variant);return}
+  if(t.dataset.addq){add(t.dataset.addq,+$("#pq").textContent,cur.variant);return}
+  if(t.dataset.q){const s=$("#pq");s.textContent=Math.max(1,+s.textContent+ +t.dataset.q);return}
+  if(t.dataset.cq){const id=t.dataset.cq;cart[id]=Math.max(0,(cart[id]||0)+ +t.dataset.d);if(!cart[id])delete cart[id];save();renderCart();return}
+  if(t.dataset.rm){delete cart[t.dataset.rm];save();renderCart();return}
+  if(t.id==="copyOrder"){
+    const field=$("#orderText");
+    field.select();
+    if(navigator.clipboard)navigator.clipboard.writeText(field.value).then(()=>toast("Заказ скопирован"),()=>toast("Скопируйте выделенный текст"));
+    else toast("Скопируйте выделенный текст");
+    return;
+  }
+  if(t.hasAttribute("data-copy")){copyMail();return}
+});
+function copyMail(){const m="researchzarina@gmail.com";
+  try{navigator.clipboard.writeText(m).then(()=>toast("Почта скопирована"),()=>toast(m))}catch(e){toast(m)}}
+document.addEventListener("submit",e=>{
+  e.preventDefault();
+  if(e.target.id==="orderForm")return;
+  if(e.target.id==="fbForm"){const f=e.target,err=$("#fbErr");
+    if(!f.email.value.trim()||!f.email.checkValidity()||!f.text.value.trim()){err.textContent="Укажите почту для ответа и напишите сообщение";err.hidden=false;return}
+    const subj=encodeURIComponent("Сообщение с сайта Потемки"+(f.name.value.trim()?" от "+f.name.value.trim():""));
+    const body=encodeURIComponent(f.text.value.trim()+"\n\nПочта для ответа: "+f.email.value.trim());
+    location.href="mailto:researchzarina@gmail.com?subject="+subj+"&body="+body;toast("Открываем почту…");return}
+});
+$("#viewer").onclick=e=>{
+  if(e.target===$("#viewer")||e.target.closest(".close-photo"))$("#viewer").close();
+  if(e.target.matches("img"))e.target.classList.toggle("zoomed");
+};
+$("#viewer").onclose=()=>{$("#viewer div").replaceChildren()};
+$("#menuBtn").onclick=()=>{$("#menu").hidden=false;document.querySelectorAll(".logo").forEach(heatLogo)};
+$("#menuClose").onclick=()=>{$("#menu").hidden=true};
+$("#cartBtn").onclick=()=>openCart(true);
+$("#cartClose").onclick=()=>openCart(false);
+$("#scrim").onclick=()=>openCart(false);
+document.addEventListener("keydown",e=>{if(e.key==="Escape"){openCart(false);$("#menu").hidden=true}});
+
+/* Иллюстрация к рассылке */
+$("#sketch").src=TEX.emblem;
+renderCart();
+{const r=parseHash();go(r.v,r.data,false);try{history.replaceState({v:r.v},"",hashFor(r.v,r.data))}catch(e){}}
+</script>
 
 </body>
 </html>

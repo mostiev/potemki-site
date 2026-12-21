@@ -1,1 +1,12 @@
 src/artifact.html
+
+/seller.html
+/_site/
+.env*
+*.key
+*.pem
+*.log
+*.sqlite*
+*.db
+node_modules/
+.DS_Store

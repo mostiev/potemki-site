@@ -1,0 +1,50 @@
+name: Publish catalog
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Assemble only the static storefront
+        env:
+          SELLER_HTML: ${{ secrets.POTEMKI_SELLER_HTML }}
+        run: |
+          set -eu
+          test -n "$SELLER_HTML"
+          mkdir _site
+          cp index.html _site/
+          cp -R images _site/images
+          printf '%s' "$SELLER_HTML" > _site/seller.html
+          grep -q 'Контакты и реквизиты' _site/seller.html
+          grep -q 'seller.html' _site/index.html
+          if grep -Eq 'checkout-widget.js|id="orderForm"|/api/orders' _site/index.html; then
+            echo "This deployment is for the read-only catalog."
+            exit 1
+          fi
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+          retention-days: 1
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: publish
